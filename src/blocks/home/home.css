@@ -1,17 +1,3 @@
-:root {
-  --bg-deep: #020806;
-  --card-grad: linear-gradient(180deg, #0e2b1f 0%, #061811 100%);
-  --neon-green: #2ee584;
-  --lemon: #e2ff3b;
-  --yellow: #facc15;
-  --yellow-light: #fef08a;
-  --lemon-glow: 0 0 14px rgba(226, 255, 59, 0.32), inset 0 0 10px rgba(46, 229, 132, 0.08);
-  --yellow-glow: 0 0 14px rgba(250, 204, 21, 0.45);
-  --green-glow: 0 0 12px rgba(46, 229, 132, 0.35);
-  --font-display: "Bebas Neue", "Impact", "Arial Black", sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, sans-serif;
-}
-
 .cb-home-stage {
   position: relative;
   width: 100%;
@@ -20,56 +6,6 @@
   isolation: isolate;
   background: #020806;
   color: #f3fbf7;
-  font-family: var(--font-body);
-  box-sizing: border-box;
-}
-
-.cb-home-stage *,
-.cb-home-stage *::before,
-.cb-home-stage *::after {
-  box-sizing: border-box;
-}
-
-/* Быстрый волновой перелив яркого изумруда и глубокого чёрного */
-.cb-home-stage::before {
-  content: "";
-  position: fixed;
-  inset: -25%;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    repeating-linear-gradient(
-      118deg,
-      rgba(16, 185, 110, 0.32) 0%,
-      rgba(5, 46, 29, 0.38) 18%,
-      rgba(2, 8, 6, 0.92) 36%,
-      rgba(16, 185, 110, 0.32) 54%,
-      rgba(2, 8, 6, 0.94) 76%,
-      rgba(16, 185, 110, 0.32) 100%
-    ),
-    radial-gradient(ellipse 80% 45% at 50% 20%, rgba(16, 185, 110, 0.36) 0%, rgba(2, 8, 6, 0) 70%);
-  will-change: transform;
-  animation: cbEmeraldWaves 5.5s ease-in-out infinite alternate;
-}
-
-@keyframes cbEmeraldWaves {
-  0% {
-    transform: translate3d(-4%, -3%, 0) scale(1.04);
-  }
-  100% {
-    transform: translate3d(4%, 3%, 0) scale(1.08);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cb-home-stage::before {
-    animation: none;
-    transform: none;
-  }
-}
-
-.cb-online-peek-layer {
-  display: none;
 }
 
 .cb-home-wrap {
@@ -132,11 +68,7 @@
   text-shadow: var(--green-glow);
 }
 
-.cb-top-brand__accent {
-  color: #ffffff;
-}
-
-/* Только шестерёнка без круга */
+/* Шестерёнка без круга */
 .cb-gear-btn {
   width: auto;
   height: auto;
@@ -245,7 +177,7 @@
   box-shadow: var(--yellow-glow);
 }
 
-/* Заголовки секций над карточками */
+/* Заголовки секций */
 .cb-section-block {
   display: flex;
   flex-direction: column;
@@ -264,13 +196,12 @@
   text-shadow: var(--green-glow);
 }
 
-/* Подсветка названий карточек */
 .cb-card-title-glow {
   color: #ffffff;
   text-shadow: 0 0 10px rgba(46, 229, 132, 0.35);
 }
 
-/* Единая лимонно-жёлтая окантовка у карточки кампании и ежедневного задания */
+/* Кампания и ежедневное задание */
 .cb-campaign-card,
 .cb-daily-card {
   border-radius: 20px;
@@ -355,14 +286,8 @@
   gap: 12px;
 }
 
-/* Только эмодзи без квадратной плашки */
 .cb-daily-card__rebus {
-  width: auto;
-  height: auto;
   padding: 4px 2px;
-  border-radius: 0;
-  background: transparent;
-  border: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -398,7 +323,7 @@
   font-weight: 700;
 }
 
-/* Плитки режимов игры */
+/* Плитки режимов */
 .cb-home-modes-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -434,6 +359,64 @@
   font-size: 12px;
   line-height: 1.25;
   color: #b7d2c6;
+}
+
+/* Онлайн-лобби */
+.cb-online-lobby-card {
+  border-radius: 20px;
+  padding: 14px;
+  background: var(--card-grad);
+  border: 1.5px solid var(--lemon);
+  box-shadow: var(--lemon-glow);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cb-online-lobby-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cb-online-lobby-card__league {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.cb-online-lobby-card__pts {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--yellow);
+}
+
+.cb-online-lobby-card__sub {
+  font-size: 12px;
+  line-height: 1.35;
+  color: #b7d2c6;
+}
+
+/* Свайп-трек только для области режимов */
+.cb-modes-viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.cb-modes-track {
+  display: flex;
+  width: 200%;
+  will-change: transform;
+}
+
+.cb-modes-page {
+  width: 50%;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
 }
 
 /* Нижний индикатор */
