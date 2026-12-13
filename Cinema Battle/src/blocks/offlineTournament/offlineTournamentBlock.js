@@ -1,192 +1,154 @@
+const DEFAULT_PLAYERS = [
+  { id: "p1", name: "Игрок 1", points: 0 },
+  { id: "p2", name: "Игрок 2", points: 0 },
+  { id: "p3", name: "Игрок 3", points: 0 }
+];
+
 export function renderOfflineTournamentBlock({
   container,
-  playerState = {},
-  lang = "ru",
+  players: initialPlayers,
   onBack,
   onOpenSettings
-}) {
+} = {}) {
   if (!container) return;
 
-  const selfNick = playerState?.nickname || "Player_01";
   let role = "host"; // "host" | "player"
-  let stage = "prep"; // "prep" | "live"
-  let buzzQueue = [];
+  let activePlayerIdx = 0;
+  let buzzedPlayerId = null;
+  let players =
+    Array.isArray(initialPlayers) && initialPlayers.length > 0
+      ? initialPlayers.map((p, idx) => ({
+          id: p.id || `p_${idx + 1}`,
+          name: p.name || `Игрок ${idx + 1}`,
+          points: Number(p.points) || 0
+        }))
+      : DEFAULT_PLAYERS.map((p) => ({ ...p }));
 
-  let players = [
-    { id: "p_self", name: selfNick, score: 0, isSelf: true },
-    { id: "p_2", name: "Player_02", score: 0, isSelf: false },
-    { id: "p_3", name: "Player_03", score: 0, isSelf: false },
-    { id: "p_4", name: "Player_04", score: 0, isSelf: false }
-  ];
-
-  function adjustScore(id, delta) {
-    players = players.map((p) => (p.id === id ? { ...p, score: Math.max(0, p.score + delta) } : p));
+  function adjustPoints(playerId, delta) {
+    players = players.map((p) =>
+      p.id === playerId ? { ...p, points: Math.max(0, p.points + delta) } : p
+    );
     draw();
   }
 
-  function pushBuzz(id) {
-    if (!buzzQueue.includes(id)) {
-      buzzQueue = [...buzzQueue, id];
-    }
-    draw();
-  }
-
-  function clearBuzz() {
-    buzzQueue = [];
+  function triggerBuzz(playerId) {
+    buzzedPlayerId = buzzedPlayerId === playerId ? null : playerId;
     draw();
   }
 
   function draw() {
-    const sorted = [...players].sort((a, b) => b.score - a.score);
+    const activePlayer = players[activePlayerIdx] || players[0];
+
+    const rosterHtml = players
+      .map((p) => {
+        const isBuzzed = buzzedPlayerId === p.id;
+        return `
+          <div class="cb-tourn-row ${isBuzzed ? "is-buzzed" : ""}">
+            <div>
+              <div class="cb-tourn-title">${p.name} ${isBuzzed ? "🔔" : ""}</div>
+              <div class="cb-tourn-sub">${isBuzzed ? "Нажал баззер первым" : "Ожидает раунд"}</div>
+            </div>
+            <div class="cb-tourn-pts-ctrl">
+              <button type="button" class="cb-tourn-step" data-pts-dec="${p.id}" aria-label="Минус очко">−</button>
+              <span class="cb-tourn-pts-val">${p.points}</span>
+              <button type="button" class="cb-tourn-step" data-pts-inc="${p.id}" aria-label="Плюс очко">+</button>
+            </div>
+          </div>
+        `;
+      })
+      .join("");
 
     container.innerHTML = `
       <div class="cb-tourn-block">
         <div class="cb-top-bar">
           <button type="button" class="cb-back-btn" id="cb-tb-back">←</button>
-          <div class="cb-tourn-role-switch">
-            <button type="button" class="cb-tourn-role-btn ${role === "host" ? "is-active" : ""}" data-role="host">Host</button>
-            <button type="button" class="cb-tourn-role-btn ${role === "player" ? "is-active" : ""}" data-role="player">Player</button>
+          <div class="cb-tourn-role-switch" role="group" aria-label="Роль">
+            <button
+              type="button"
+              class="cb-tourn-role-btn ${role === "host" ? "is-active" : ""}"
+              data-tourn-role="host"
+            >
+              Ведущий
+            </button>
+            <button
+              type="button"
+              class="cb-tourn-role-btn ${role === "player" ? "is-active" : ""}"
+              data-tourn-role="player"
+            >
+              Игрок
+            </button>
           </div>
           <button type="button" class="cb-gear-btn" id="cb-tb-settings">⚙</button>
         </div>
 
-        ${
-          stage === "prep"
-            ? `
-              <div class="cb-tourn-card">
-                <div class="cb-tourn-title">🏆 LAN / Hotspot Party Tournament</div>
-                <div class="cb-tourn-sub">${players.length} players • Local table / hotspot</div>
-                <ul class="cb-tourn-rules">
-                  <li>Players press buzz when they know the answer.</li>
-                  <li>Host awards +1 or deducts -1 point in order of buzz.</li>
-                  <li>Highest score after all rounds wins the tournament.</li>
-                </ul>
-              </div>
+        <div class="cb-tourn-card">
+          <div class="cb-tourn-title">🏅 Вечеринка на одном экране</div>
+          <div class="cb-tourn-sub">
+            ${
+              role === "host"
+                ? "Режим ведущего: начисляйте очки и следите за сигналом баззера."
+                : `Режим игрока (${activePlayer.name}): жмите баззер при ответе.`
+            }
+          </div>
+          <ul class="cb-tourn-rules">
+            <li>Первый нажавший баззер подсвечивается в списке игроков.</li>
+            <li>Ведущий добавляет или снимает очки кнопками «+» и «−».</li>
+            <li>Повторное нажатие на активный баззер сбрасывает сигнал.</li>
+          </ul>
+        </div>
 
-              <div class="cb-tourn-card">
-                <div class="cb-tourn-title">Roster (${players.length})</div>
-                <div class="cb-tourn-roster">
-                  ${players
-                    .map(
-                      (p) => `
-                        <div class="cb-tourn-row">
-                          <div>
-                            <div style="font-size:13px;font-weight:800;">${p.name}</div>
-                            <div class="cb-tourn-sub">${p.score} pts</div>
-                          </div>
-                          ${
-                            role === "host"
-                              ? `
-                                <div class="cb-tourn-pts-ctrl">
-                                  <button type="button" class="cb-tourn-step" data-delta="-1" data-id="${p.id}">−</button>
-                                  <span class="cb-tourn-pts-val">${p.score}</span>
-                                  <button type="button" class="cb-tourn-step" data-delta="1" data-id="${p.id}">+</button>
-                                </div>
-                              `
-                              : `<span style="font-size:13px;font-weight:800;color:#fde047;">★ ${p.score}</span>`
-                          }
-                        </div>
-                      `
-                    )
-                    .join("")}
-                </div>
-              </div>
+        <button
+          type="button"
+          class="cb-tourn-buzzer-btn"
+          id="cb-tb-buzzer"
+        >
+          ${buzzedPlayerId === activePlayer.id ? "🔔 БАЗЗЕР АКТИВЕН — СБРОСИТЬ" : `⚡ БАЗЗЕР (${activePlayer.name})`}
+        </button>
 
-              <button type="button" class="cb-primary-btn" id="cb-tb-start">▶ Start Tournament</button>
-            `
-            : `
-              <div class="cb-tourn-card">
-                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-                  <div class="cb-tourn-title">Buzz Queue (${buzzQueue.length})</div>
-                  ${
-                    role === "host"
-                      ? `<button type="button" class="cb-link-btn" id="cb-tb-clear-buzz">Reset Buzz</button>`
-                      : ""
-                  }
-                </div>
-                <div class="cb-tourn-sub">
-                  ${
-                    buzzQueue.length > 0
-                      ? buzzQueue
-                          .map((id, idx) => `#${idx + 1} ${players.find((x) => x.id === id)?.name || id}`)
-                          .join(" • ")
-                      : "Waiting for buzz..."
-                  }
-                </div>
-              </div>
-
-              ${
-                role === "player"
-                  ? `<button type="button" class="cb-tourn-buzzer-btn" id="cb-tb-self-buzz">🔔 BUZZ (${selfNick})</button>`
-                  : ""
-              }
-
-              <div class="cb-tourn-card">
-                <div class="cb-tourn-title">Scoreboard</div>
-                <div class="cb-tourn-roster">
-                  ${sorted
-                    .map((p, idx) => {
-                      const buzzPos = buzzQueue.indexOf(p.id);
-                      return `
-                        <div class="cb-tourn-row ${buzzPos >= 0 ? "is-buzzed" : ""}">
-                          <div>
-                            <div style="font-size:13px;font-weight:800;">#${idx + 1} ${p.name}</div>
-                            <div class="cb-tourn-sub">${buzzPos >= 0 ? `Buzzed #${buzzPos + 1}` : "Ready"}</div>
-                          </div>
-                          <div class="cb-tourn-pts-ctrl">
-                            ${
-                              role === "host"
-                                ? `<button type="button" class="cb-tourn-step" data-delta="-1" data-id="${p.id}">−</button>`
-                                : ""
-                            }
-                            <span class="cb-tourn-pts-val">${p.score}</span>
-                            ${
-                              role === "host"
-                                ? `<button type="button" class="cb-tourn-step" data-delta="1" data-id="${p.id}">+</button>`
-                                : ""
-                            }
-                          </div>
-                        </div>
-                      `;
-                    })
-                    .join("")}
-                </div>
-              </div>
-
-              <button type="button" class="cb-secondary-action" id="cb-tb-to-prep">← Back to Setup</button>
-            `
-        }
+        <div class="cb-tourn-card">
+          <div class="cb-tourn-title">Счёт игроков</div>
+          <div class="cb-tourn-roster">
+            ${rosterHtml}
+          </div>
+        </div>
       </div>
     `;
 
     container.querySelector("#cb-tb-back")?.addEventListener("click", () => {
       if (typeof onBack === "function") onBack();
     });
+
     container.querySelector("#cb-tb-settings")?.addEventListener("click", () => {
       if (typeof onOpenSettings === "function") onOpenSettings();
     });
-    container.querySelectorAll("[data-role]").forEach((btn) => {
+
+    container.querySelectorAll("[data-tourn-role]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        role = btn.dataset.role;
-        draw();
+        const nextRole = btn.getAttribute("data-tourn-role");
+        if (nextRole === "host" || nextRole === "player") {
+          role = nextRole;
+          draw();
+        }
       });
     });
-    container.querySelectorAll("[data-delta]").forEach((btn) => {
+
+    container.querySelector("#cb-tb-buzzer")?.addEventListener("click", () => {
+      triggerBuzz(activePlayer.id);
+    });
+
+    container.querySelectorAll("[data-pts-dec]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        adjustScore(btn.dataset.id, Number(btn.dataset.delta));
+        const id = btn.getAttribute("data-pts-dec");
+        if (id) adjustPoints(id, -1);
       });
     });
-    container.querySelector("#cb-tb-start")?.addEventListener("click", () => {
-      buzzQueue = [];
-      stage = "live";
-      draw();
+
+    container.querySelectorAll("[data-pts-inc]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.getAttribute("data-pts-inc");
+        if (id) adjustPoints(id, 1);
+      });
     });
-    container.querySelector("#cb-tb-to-prep")?.addEventListener("click", () => {
-      stage = "prep";
-      draw();
-    });
-    container.querySelector("#cb-tb-clear-buzz")?.addEventListener("click", clearBuzz);
-    container.querySelector("#cb-tb-self-buzz")?.addEventListener("click", () => pushBuzz("p_self"));
   }
 
   draw();

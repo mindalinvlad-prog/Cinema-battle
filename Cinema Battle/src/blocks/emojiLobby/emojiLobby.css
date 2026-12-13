@@ -1,0 +1,283 @@
+.cb-emoji-lobby {
+  min-height: 100dvh;
+  padding: 14px 16px calc(34px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: radial-gradient(circle at 50% 0%, #0d3324 0%, #061a12 68%);
+  color: #f2fbf7;
+  font-family: var(--font-body, "Inter", system-ui, -apple-system, sans-serif);
+  box-sizing: border-box;
+}
+
+.cb-emoji-lobby__brand {
+  font-family: var(--font-display, "Bebas Neue", "Cinzel", Impact, sans-serif);
+  font-size: 20px;
+  letter-spacing: 0.8px;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.cb-emoji-lobby__status {
+  font-size: 13px;
+  font-weight: 800;
+  color: #2ee584;
+}
+
+.cb-emoji-summary-card {
+  padding: 14px 16px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(16, 46, 33, 0.95) 0%, rgba(8, 28, 20, 0.98) 100%);
+  border: 1.5px solid var(--lemon-border, #d9f93b);
+  box-shadow: 0 0 14px var(--lemon-glow, rgba(217, 249, 59, 0.28));
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cb-emoji-summary-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cb-emoji-summary-card__title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.cb-emoji-summary-card__counter {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--lemon-border, #d9f93b);
+  background: rgba(217, 249, 59, 0.12);
+  border: 1px solid rgba(217, 249, 59, 0.45);
+}
+
+.cb-emoji-summary-card__sub {
+  font-size: 12.5px;
+  color: #b7d2c6;
+}
+
+.cb-emoji-slots-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cb-emoji-slot {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 18px;
+  border: 1.5px solid rgba(217, 249, 59, 0.65);
+  background: linear-gradient(180deg, rgba(16, 46, 33, 0.95) 0%, rgba(8, 28, 20, 0.98) 100%);
+  box-shadow: 0 0 10px rgba(217, 249, 59, 0.16);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.cb-emoji-slot__clues {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: #061a12;
+  border: 1px solid rgba(46, 229, 132, 0.35);
+  font-size: 20px;
+  line-height: 1;
+}
+
+.cb-emoji-slot__tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+  background: rgba(46, 229, 132, 0.16);
+  color: #2ee584;
+}
+
+.cb-emoji-slot.is-solved {
+  border-color: #2ee584;
+  background: rgba(22, 62, 45, 0.9);
+}
+
+.cb-emoji-slot.is-locked {
+  opacity: 0.55;
+  border-color: rgba(46, 229, 132, 0.25);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.cb-emoji-stage-card {
+  padding: 20px 16px;
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(16, 46, 33, 0.96) 0%, rgba(8, 28, 20, 0.98) 100%);
+  border: 1.5px solid var(--lemon-border, #d9f93b);
+  box-shadow: 0 0 16px var(--lemon-glow, rgba(217, 249, 59, 0.28));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cb-emoji-stage-card__clues {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 34px;
+  line-height: 1.1;
+}
+
+.cb-emoji-stage-card__hint {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--lemon-border, #d9f93b);
+  text-align: center;
+}
+
+.cb-emoji-hint-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(46, 229, 132, 0.45);
+  background: #061a12;
+  color: #2ee584;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cb-emoji-options {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.cb-emoji-option {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1.5px solid rgba(217, 249, 59, 0.55);
+  background: rgba(13, 38, 28, 0.94);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cb-emoji-option__num {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background: rgba(46, 229, 132, 0.16);
+  color: #2ee584;
+  font-size: 14px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cb-emoji-option__label {
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.cb-emoji-option.is-correct {
+  border-color: #2ee584;
+  background: rgba(46, 229, 132, 0.24);
+}
+
+.cb-emoji-option.is-wrong {
+  border-color: #f43f5e;
+  background: rgba(244, 63, 94, 0.22);
+}
+
+.cb-emoji-result-card {
+  padding: 20px 16px;
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(16, 46, 33, 0.96) 0%, rgba(8, 28, 20, 0.98) 100%);
+  border: 1.5px solid var(--lemon-border, #d9f93b);
+  box-shadow: 0 0 14px var(--lemon-glow, rgba(217, 249, 59, 0.28));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.cb-emoji-result-card__badge {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.cb-emoji-result-card__badge.is-win {
+  background: rgba(46, 229, 132, 0.2);
+  color: #2ee584;
+}
+
+.cb-emoji-result-card__badge.is-miss {
+  background: rgba(244, 63, 94, 0.2);
+  color: #fda4af;
+}
+
+.cb-emoji-result-card__clues {
+  display: inline-flex;
+  gap: 10px;
+  font-size: 28px;
+}
+
+.cb-emoji-result-card__answer {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.cb-emoji-result-card__meta {
+  font-size: 12.5px;
+  color: #b7d2c6;
+}
+
+.cb-emoji-result-actions {
+  width: 100%;
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cb-emoji-secondary-btn {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 15px;
+  border: 1.5px solid var(--lemon-border, #d9f93b);
+  background: rgba(13, 38, 28, 0.92);
+  color: #f2fbf7;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cb-emoji-done-note {
+  padding: 12px 14px;
+  border-radius: 16px;
+  text-align: center;
+  font-size: 13px;
+  color: #b7d2c6;
+  background: rgba(13, 38, 28, 0.85);
+  border: 1px solid rgba(46, 229, 132, 0.3);
+}

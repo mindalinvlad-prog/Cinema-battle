@@ -1,0 +1,13 @@
+:root {
+  --bg-deep: #020806;
+  --card-grad: linear-gradient(180deg, #0e2b1f 0%, #061811 100%);
+  --neon-green: #2ee584;
+  --lemon: #e2ff3b;
+  --yellow: #facc15;
+  --yellow-light: #fef08a;
+  --lemon-glow: 0 0 14px rgba(226, 255, 59, 0.32), inset 0 0 10px rgba(46, 229, 132, 0.08);
+  --yellow-glow: 0 0 14px rgba(250, 204, 21, 0.45);
+  --green-glow: 0 0 12px rgba(46, 229, 132, 0.35);
+  --font-display: "Bebas Neue", "Impact", "Arial Black", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}

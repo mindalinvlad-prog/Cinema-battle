@@ -1,0 +1,24 @@
+@keyframes cbPulseGlow {
+  0%, 100% {
+    box-shadow: var(--lemon-glow);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(226, 255, 59, 0.48), inset 0 0 12px rgba(46, 229, 132, 0.14);
+  }
+}
+
+.cb-home-mode-tile:active,
+.cb-campaign-card:active,
+.cb-daily-card:active {
+  transform: scale(0.985);
+}
+
+.cb-mini-pill.is-next {
+  animation: cbPulseGlow 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cb-mini-pill.is-next {
+    animation: none;
+  }
+}

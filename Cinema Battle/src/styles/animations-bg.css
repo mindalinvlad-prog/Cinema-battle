@@ -1,0 +1,36 @@
+/* Быстрый волновой перелив яркого изумруда и глубокого чёрного */
+.cb-bg-waves {
+  position: fixed;
+  inset: -25%;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(
+      118deg,
+      rgba(16, 185, 110, 0.32) 0%,
+      rgba(5, 46, 29, 0.38) 18%,
+      rgba(2, 8, 6, 0.92) 36%,
+      rgba(16, 185, 110, 0.32) 54%,
+      rgba(2, 8, 6, 0.94) 76%,
+      rgba(16, 185, 110, 0.32) 100%
+    ),
+    radial-gradient(ellipse 80% 45% at 50% 20%, rgba(16, 185, 110, 0.36) 0%, rgba(2, 8, 6, 0) 70%);
+  will-change: transform;
+  animation: cbEmeraldWaves 5.5s ease-in-out infinite alternate;
+}
+
+@keyframes cbEmeraldWaves {
+  0% {
+    transform: translate3d(-4%, -3%, 0) scale(1.04);
+  }
+  100% {
+    transform: translate3d(4%, 3%, 0) scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cb-bg-waves {
+    animation: none;
+    transform: none;
+  }
+}
