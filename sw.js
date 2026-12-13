@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cinema-battle-v29';
+const CACHE_NAME = 'cinema-battle-v31';
 const CORE_ASSETS = [
   './',
   './index.html',
