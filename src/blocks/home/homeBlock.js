@@ -1,5 +1,5 @@
-import { renderTicketIcon } from "../../ui-engine/components/ticketIcon.js";
-import { renderEmojiLobbyBlock } from "./blocks/emojiLobby/emojiLobbyBlock.js";
+import { renderTicketIcon } from "../../../ui-engine/components/ticketIcon.js"; 
+import { renderEmojiLobbyBlock } from "../emojiLobby/emojiLobbyBlock.js";
 
 const DEFAULT_STORIES = [
   {
