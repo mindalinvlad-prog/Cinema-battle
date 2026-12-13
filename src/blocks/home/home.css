@@ -1,69 +1,36 @@
-:root {
-  --bg-emerald-deep: #061a12;
-  --bg-card-dark: #0d261c;
-  --neon-green: #2ee584;
-  --lemon-border: #d9f93b;
-  --yellow-accent: #facc15;
-  --yellow-bright: #fde047;
-  --lemon-glow: rgba(217, 249, 59, 0.3);
-  --yellow-glow: rgba(250, 204, 21, 0.35);
-  --green-glow: rgba(46, 229, 132, 0.28);
-  --font-display: "Bebas Neue", "Impact", "Arial Black", sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, sans-serif;
-}
-
-.cb-home-stage,
-.cb-home-stage.cb-fullscreen-mode {
+.cb-home-stage {
   position: relative;
   width: 100%;
   min-height: 100dvh;
-  margin: 0;
-  padding: 0;
   overflow-x: hidden;
-  background: radial-gradient(circle at 50% 0%, #0d3324 0%, #061a12 68%);
-  color: #f2fbf7;
+  background: radial-gradient(ellipse 95% 40% at 50% 0%, #103d2b 0%, #072116 55%, #04140e 100%);
+  color: #f3fbf7;
   font-family: var(--font-body);
-  box-sizing: border-box;
-}
-
-.cb-home-stage *,
-.cb-home-stage *::before,
-.cb-home-stage *::after {
-  box-sizing: border-box;
 }
 
 .cb-home-wrap {
   width: 100%;
-  max-width: 480px;
+  max-width: 440px;
   min-height: 100dvh;
   margin: 0 auto;
-  padding: max(12px, env(safe-area-inset-top)) 14px calc(32px + env(safe-area-inset-bottom));
+  padding: max(12px, env(safe-area-inset-top)) 14px calc(34px + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 11px;
 }
 
-/* Убираем любые белые рамки / outline от фокуса или внешних стилей */
-.cb-home-stage :is(button, div, section, span, a):focus,
-.cb-home-stage :is(button, div, section, span, a):focus-visible,
-.cb-home-stage .cb-interactive-card,
-.cb-home-stage .cb-interactive-card:hover,
-.cb-home-stage .cb-interactive-card:active {
-  outline: none !important;
-  box-shadow: none;
-}
-
+/* Шапка */
 .cb-top-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
 }
 
 .cb-top-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .cb-top-brand__emoji {
@@ -73,53 +40,54 @@
 
 .cb-top-brand__text {
   font-family: var(--font-display);
-  font-size: 28px;
+  font-size: 30px;
   line-height: 1;
   letter-spacing: 1px;
   font-style: italic;
   color: #ffffff;
-  text-shadow: 0 0 12px var(--green-glow);
+  text-shadow: var(--green-glow);
 }
 
 .cb-top-brand__accent {
   color: #ffffff;
 }
 
-/* Жёлтая кнопка настроек как на эскизе */
 .cb-gear-btn {
-  width: 38px;
-  height: 38px;
+  width: 36px;
+  height: 36px;
   border-radius: 999px;
-  border: 1.5px solid var(--yellow-bright);
-  background: rgba(26, 24, 6, 0.92);
-  color: var(--yellow-accent);
-  font-size: 19px;
+  border: 1.5px solid var(--yellow-light);
+  background: rgba(32, 27, 4, 0.92);
+  color: var(--yellow);
+  font-size: 18px;
   line-height: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 12px var(--yellow-glow) !important;
+  box-shadow: var(--yellow-glow);
   cursor: pointer;
 }
 
+/* Карточка игрока */
 .cb-profile-card {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 12px 14px;
+  padding: 10px 14px;
   border-radius: 22px;
-  background: rgba(13, 38, 28, 0.92);
-  border: 1.5px solid rgba(46, 229, 132, 0.45);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35) !important;
+  background: var(--card-grad);
+  border: 1.5px solid rgba(46, 229, 132, 0.55);
+  box-shadow: 0 0 14px rgba(46, 229, 132, 0.16);
 }
 
 .cb-profile-avatar {
-  width: 48px;
-  height: 48px;
+  width: 46px;
+  height: 46px;
   border-radius: 999px;
   padding: 2px;
-  background: rgba(46, 229, 132, 0.25);
+  background: rgba(46, 229, 132, 0.22);
   border: 1.5px solid var(--neon-green);
+  box-shadow: var(--green-glow);
   flex-shrink: 0;
 }
 
@@ -127,11 +95,11 @@
   width: 100%;
   height: 100%;
   border-radius: 999px;
-  background: #061a12;
+  background: #051710;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 22px;
+  font-size: 21px;
 }
 
 .cb-profile-info {
@@ -140,15 +108,14 @@
 }
 
 .cb-profile-name {
-  font-family: var(--font-body);
   font-size: 17px;
   font-weight: 800;
   color: #ffffff;
-  line-height: 1.2;
+  line-height: 1.15;
 }
 
 .cb-profile-sub {
-  margin-top: 4px;
+  margin-top: 3px;
   font-size: 12.5px;
   color: #b7d2c6;
 }
@@ -163,15 +130,15 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
+  color: var(--yellow);
   font-weight: 700;
-  color: var(--yellow-accent);
 }
 
 .cb-league-link-btn {
   background: none;
   border: none;
   padding: 0;
-  color: #9be7be;
+  color: #a7f3d0;
   font-size: 12.5px;
   font-weight: 600;
   text-decoration: underline;
@@ -179,21 +146,19 @@
   cursor: pointer;
 }
 
-/* Жёлтая кнопка FREE как на эскизе */
 .cb-free-badge {
   padding: 5px 14px;
   border-radius: 999px;
-  background: linear-gradient(180deg, #fde047 0%, #eab308 100%);
-  border: 1.5px solid var(--yellow-bright);
-  color: #1a1400;
-  font-family: var(--font-body);
+  background: linear-gradient(180deg, #fef08a 0%, #eab308 100%);
+  border: 1.5px solid var(--yellow-light);
+  color: #181200;
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: 0.6px;
-  box-shadow: 0 0 12px var(--yellow-glow) !important;
+  letter-spacing: 0.5px;
+  box-shadow: var(--yellow-glow);
 }
 
-/* Заголовок секции стоит над карточкой, рамка идёт под ним */
+/* Заголовки секций над карточками */
 .cb-section-block {
   display: flex;
   flex-direction: column;
@@ -203,51 +168,43 @@
 .cb-section-heading {
   padding: 0 2px;
   font-family: var(--font-display);
-  font-size: 22px;
-  line-height: 1.05;
-  letter-spacing: 0.8px;
+  font-size: 23px;
+  line-height: 1;
+  letter-spacing: 0.9px;
   font-style: italic;
   text-transform: uppercase;
   color: #ffffff;
-  text-shadow: 0 0 10px var(--green-glow);
+  text-shadow: var(--green-glow);
 }
 
 /* Подсветка названий карточек */
-.cb-card-glow-title {
+.cb-card-title-glow {
   color: #ffffff;
-  text-shadow: 0 0 10px rgba(46, 229, 132, 0.32), 0 1px 4px rgba(0, 0, 0, 0.65);
-  transition: color 0.18s ease, text-shadow 0.18s ease;
+  text-shadow: 0 0 10px rgba(46, 229, 132, 0.35);
 }
 
-.cb-campaign-card:hover .cb-card-glow-title,
-.cb-daily-card:hover .cb-card-glow-title,
-.cb-home-mode-tile:hover .cb-card-glow-title {
-  color: #f4ffcf;
-  text-shadow: 0 0 14px var(--lemon-glow), 0 0 8px var(--green-glow);
-}
-
-.cb-campaign-card,
-.cb-daily-card {
-  border-radius: 22px;
-  padding: 14px;
-  background: linear-gradient(180deg, rgba(16, 46, 33, 0.95) 0%, rgba(8, 28, 20, 0.98) 100%);
-  border: 1.5px solid var(--lemon-border);
-  box-shadow: 0 0 16px var(--lemon-glow), inset 0 0 12px rgba(46, 229, 132, 0.08) !important;
+/* Карточка кампании */
+.cb-campaign-card {
+  border-radius: 20px;
+  padding: 12px;
+  background: var(--card-grad);
+  border: 1.5px solid var(--lemon);
+  box-shadow: var(--lemon-glow);
   cursor: pointer;
 }
 
 .cb-campaign-card__grid {
   display: grid;
-  grid-template-columns: 92px 1fr;
+  grid-template-columns: 94px 1fr;
   gap: 12px;
   align-items: center;
 }
 
 .cb-campaign-card__art {
-  width: 92px;
-  height: 92px;
-  border-radius: 16px;
-  background: #061a12;
+  width: 94px;
+  height: 94px;
+  border-radius: 14px;
+  background: #051710;
   border: 1px solid rgba(46, 229, 132, 0.35);
   display: flex;
   align-items: center;
@@ -255,7 +212,7 @@
 }
 
 .cb-campaign-card__art-icon {
-  font-size: 40px;
+  font-size: 42px;
 }
 
 .cb-campaign-card__title {
@@ -264,9 +221,9 @@
 }
 
 .cb-campaign-card__sub {
-  margin-top: 3px;
-  font-size: 12.5px;
-  line-height: 1.35;
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.3;
   color: #b7d2c6;
 }
 
@@ -274,7 +231,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-top: 8px;
+  margin-top: 7px;
 }
 
 .cb-mini-pill {
@@ -286,9 +243,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: rgba(6, 26, 18, 0.9);
-  border: 1px solid rgba(155, 231, 190, 0.35);
-  color: #d8eee3;
+  background: rgba(5, 23, 16, 0.9);
+  border: 1px solid rgba(167, 243, 208, 0.35);
+  color: #d1fae5;
 }
 
 .cb-mini-pill.is-next {
@@ -298,10 +255,20 @@
 }
 
 .cb-campaign-card__stat {
-  margin-top: 8px;
+  margin-top: 7px;
   font-size: 12px;
   font-weight: 700;
-  color: #cfe7db;
+  color: #d1fae5;
+}
+
+/* Карточка ежедневного задания */
+.cb-daily-card {
+  border-radius: 20px;
+  padding: 12px;
+  background: var(--card-grad);
+  border: 1.5px solid var(--lemon);
+  box-shadow: var(--lemon-glow);
+  cursor: pointer;
 }
 
 .cb-daily-card__row {
@@ -311,16 +278,16 @@
 }
 
 .cb-daily-card__rebus {
-  width: 92px;
+  width: 94px;
   height: 82px;
-  border-radius: 16px;
-  background: #061a12;
+  border-radius: 14px;
+  background: #051710;
   border: 1px solid rgba(46, 229, 132, 0.35);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 4px;
-  font-size: 22px;
+  font-size: 23px;
   flex-shrink: 0;
 }
 
@@ -330,53 +297,51 @@
 }
 
 .cb-daily-card__sub {
-  margin-top: 3px;
-  font-size: 12.5px;
-  line-height: 1.35;
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.3;
   color: #b7d2c6;
 }
 
 .cb-daily-card__meta {
   margin-top: 6px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  font-size: 12px;
 }
 
 .cb-daily-card__counter {
-  padding: 2px 9px;
+  display: inline-block;
+  padding: 3px 10px;
   border-radius: 999px;
-  background: rgba(22, 101, 52, 0.55);
-  border: 1px solid rgba(46, 229, 132, 0.5);
+  background: rgba(20, 83, 45, 0.75);
+  border: 1px solid rgba(46, 229, 132, 0.55);
   color: #86efac;
+  font-size: 12px;
   font-weight: 700;
 }
 
+/* Плитки режимов игры */
 .cb-home-modes-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 11px;
 }
 
 .cb-home-mode-tile {
   padding: 14px 10px;
   border-radius: 20px;
-  background: linear-gradient(180deg, rgba(16, 46, 33, 0.95) 0%, rgba(8, 28, 20, 0.98) 100%);
-  border: 1.5px solid var(--lemon-border);
-  box-shadow: 0 0 14px var(--lemon-glow) !important;
+  background: var(--card-grad);
+  border: 1.5px solid var(--lemon);
+  box-shadow: var(--lemon-glow);
   color: #ffffff;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 6px;
+  gap: 5px;
   cursor: pointer;
 }
 
 .cb-home-mode-tile__badge {
-  font-size: 28px;
+  font-size: 32px;
   line-height: 1.1;
 }
 
@@ -387,19 +352,20 @@
 
 .cb-home-mode-tile__desc {
   font-size: 12px;
-  line-height: 1.3;
+  line-height: 1.25;
   color: #b7d2c6;
 }
 
+/* Нижний индикатор */
 .cb-mode-carousel {
   position: fixed;
   left: 50%;
   bottom: calc(10px + env(safe-area-inset-bottom));
   transform: translateX(-50%);
-  width: min(260px, 70vw);
+  width: min(250px, 68vw);
   padding: 6px 10px;
   border-radius: 999px;
-  background: rgba(6, 26, 18, 0.92);
+  background: rgba(4, 20, 14, 0.92);
   border: 1px solid rgba(46, 229, 132, 0.35);
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -415,7 +381,7 @@
 
 .cb-mode-carousel__bar.is-active {
   background: var(--neon-green);
-  box-shadow: 0 0 8px var(--green-glow);
+  box-shadow: var(--green-glow);
 }
 
 .cb-online-peek-layer {
