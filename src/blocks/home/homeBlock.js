@@ -1,15 +1,17 @@
 import { renderTicketIcon } from "../../ui-engine/components/ticketIcon.js";
+import { renderEmojiLobbyBlock } from "./blocks/emojiLobby/emojiLobbyBlock.js";
 
 const DEFAULT_STORIES = [
   {
     id: "story_1_cosmos",
-    title: "DreamWorks",
-    subtitle: "Легендарная анимация в мире кино",
-    badge: "DREAMWORKS",
+    title: "Кампания",
+    subtitle: "Погружайся в культовые франшизы и сериалы",
     icon: "🏰",
     levelsCount: 10
   }
 ];
+
+const DAILY_REBUS_PREVIEW = ["🦁", "👑", "🌅"];
 
 const SWIPE_COMMIT_PX = 68;
 const SWIPE_LOCK_PX = 10;
@@ -40,19 +42,26 @@ function getLeagueName(i18n, leagueId) {
       return localized;
     }
   }
-  return "Массовка";
+  return "Зритель";
+}
+
+function getDailyRebusRemaining(playerState = {}) {
+  const raw =
+    playerState?.dailyEmojiLeft ??
+    playerState?.dailyRiddlesLeft ??
+    playerState?.dailyTask?.remaining;
+  if (typeof raw === "number" && Number.isFinite(raw)) {
+    return Math.max(0, Math.min(3, Math.floor(raw)));
+  }
+  return 3;
 }
 
 function setCarouselState(carouselEl, targetMode) {
   if (!carouselEl) return;
-  const offlineRect = carouselEl.querySelector('[data-carousel-mode="offline"]');
-  const onlineRect = carouselEl.querySelector('[data-carousel-mode="online"]');
-  if (offlineRect) {
-    offlineRect.classList.toggle("is-active", targetMode === "offline");
-  }
-  if (onlineRect) {
-    onlineRect.classList.toggle("is-active", targetMode === "online");
-  }
+  const offlineBar = carouselEl.querySelector('[data-carousel-mode="offline"]');
+  const onlineBar = carouselEl.querySelector('[data-carousel-mode="online"]');
+  if (offlineBar) offlineBar.classList.toggle("is-active", targetMode === "offline");
+  if (onlineBar) onlineBar.classList.toggle("is-active", targetMode === "online");
 }
 
 function attachSmoothOnlinePull(homeEl, peekEl, carouselEl, onSwitchToOnline) {
@@ -235,41 +244,44 @@ function attachSmoothOnlinePull(homeEl, peekEl, carouselEl, onSwitchToOnline) {
   });
 }
 
-export function renderHomeBlock({
-  container,
-  playerState = {},
-  i18n,
-  stories = DEFAULT_STORIES,
-  onOpenCampaign,
-  onOpenAlias,
-  onOpenTournament,
-  onOpenLeagues,
-  onSwitchToOnline,
-  onOpenSettings
-}) {
+export function renderHomeBlock(props = {}) {
+  const {
+    container,
+    playerState = {},
+    i18n,
+    stories = DEFAULT_STORIES,
+    onOpenCampaign,
+    onOpenEmojiLobby,
+    onOpenAlias,
+    onOpenTournament,
+    onOpenLeagues,
+    onSwitchToOnline,
+    onOpenSettings
+  } = props;
+
   if (!container) return;
 
   const nick = playerState?.nickname || "Player_01";
   const avatar = playerState?.avatar || "🎬";
   const tickets = getTicketBalance(playerState);
   const leagueName = getLeagueName(i18n, playerState?.leagueId);
+  const dailyLeft = getDailyRebusRemaining(playerState);
 
   const freeBadge = getText(i18n, "freeBadge", "FREE");
-  const offlineLabel = getText(i18n, "offlineTab", "Офлайн");
-  const onlineLabel = getText(i18n, "onlineTab", "Онлайн");
-  const campaignTitle = getText(i18n, "home.continueTitle", "Кампания");
+  const campaignHeader = getText(i18n, "home.continueTitle", "Кампания");
   const campaignDesc = getText(
     i18n,
     "home.continueSub",
     "Погружайся в культовые франшизы и сериалы"
   );
-  const allStoriesLabel = getText(i18n, "home.allStories", "Все кампании ›");
-  const playLabel = getText(i18n, "home.playBtn", "▶ Играть");
-  const modesTitle = getText(i18n, "home.modesTitle", "Режимы игры");
+  const dailyHeader = getText(i18n, "home.dailyTitle", "Ежедневное задание");
+  const dailyCardTitle = getText(i18n, "home.dailyCardTitle", "Угадай фильм по эмодзи");
+  const dailySub = getText(i18n, "home.dailySub", "3 ребуса в день");
+  const modesHeader = getText(i18n, "home.modesTitle", "Режимы игры");
   const aliasTitle = getText(i18n, "home.aliasTitle", "Элиас");
-  const aliasDesc = getText(i18n, "home.aliasDesc", "Объясняй слова");
+  const aliasDesc = getText(i18n, "home.aliasDesc", "Объясняй на скорость");
   const tournamentTitle = getText(i18n, "home.tournamentTitle", "Турнир");
-  const tournamentDesc = getText(i18n, "home.tournamentDesc", "Игра по точке доступа");
+  const tournamentDesc = getText(i18n, "home.tournamentDesc", "Битва на одном экране");
 
   const list = Array.isArray(stories) && stories.length > 0 ? stories : DEFAULT_STORIES;
   const activeStory =
@@ -295,7 +307,7 @@ export function renderHomeBlock({
       <div class="cb-online-peek-layer" id="cb-home-online-peek" aria-hidden="true">
         <span class="cb-online-peek-layer__badge">ONLINE LOBBY</span>
         <div class="cb-online-peek-layer__card">
-          <div class="cb-online-peek-layer__title">🌐 Онлайн-арена</div>
+          <div class="cb-online-peek-layer__title">Онлайн-арена</div>
           <div class="cb-online-peek-layer__sub">Дуэль 1 vs 1 • Турнир на 5 игроков • Рейтинг</div>
         </div>
       </div>
@@ -328,61 +340,66 @@ export function renderHomeBlock({
           <span class="cb-free-badge">${freeBadge}</span>
         </div>
 
-        <div class="cb-home-section">
-          <div class="cb-home-section__head">
-            <div>
-              <div class="cb-home-section__title">⭐ ${campaignTitle}</div>
-              <div class="cb-home-section__sub">${campaignDesc}</div>
-            </div>
-            <button type="button" class="cb-link-btn" id="cb-home-all-stories">${allStoriesLabel}</button>
+        <div class="cb-campaign-card cb-interactive-card" id="cb-home-campaign-card" role="button" tabindex="0">
+          <div class="cb-card-header-ribbon">
+            <span class="cb-card-header-ribbon__title">${campaignHeader}</span>
+            <span class="cb-card-header-ribbon__hint">PLAY</span>
           </div>
-
-          <div class="cb-campaign-hero" id="cb-home-campaign-card">
-            <div class="cb-campaign-hero__art">
-              <span class="cb-campaign-hero__art-icon">${activeStory.icon || "🏰"}</span>
-              <span class="cb-campaign-hero__art-tag">${activeStory.badge || "CAMPAIGN"}</span>
+          <div class="cb-campaign-card__grid">
+            <div class="cb-campaign-card__art">
+              <span class="cb-campaign-card__art-icon">${activeStory.icon || "🏰"}</span>
             </div>
-            <div class="cb-campaign-hero__body">
-              <div>
-                <div class="cb-campaign-hero__title">${activeStory.title}</div>
-                <div class="cb-campaign-hero__sub">${activeStory.subtitle || ""}</div>
-              </div>
-              <div class="cb-campaign-hero__pills">${stepPills}</div>
-              <div class="cb-campaign-hero__foot">
-                <span class="cb-campaign-hero__stat">🏆 ${completedCount} / ${levelsCount} раундов</span>
-                <button type="button" class="cb-play-inline-btn" id="cb-home-campaign-btn">${playLabel}</button>
+            <div class="cb-campaign-card__body">
+              <div class="cb-campaign-card__title">${activeStory.title}</div>
+              <div class="cb-campaign-card__sub">${activeStory.subtitle || campaignDesc}</div>
+              <div class="cb-campaign-card__pills">${stepPills}</div>
+              <div class="cb-campaign-card__stat">🏆 ${completedCount} / ${levelsCount} раундов</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cb-daily-card cb-interactive-card" id="cb-home-daily-card" role="button" tabindex="0">
+          <div class="cb-card-header-ribbon">
+            <span class="cb-card-header-ribbon__title">${dailyHeader}</span>
+            <span class="cb-card-header-ribbon__hint">LOBBY</span>
+          </div>
+          <div class="cb-daily-card__row">
+            <div class="cb-daily-card__rebus" aria-hidden="true">
+              ${DAILY_REBUS_PREVIEW.map((em) => `<span>${em}</span>`).join("")}
+            </div>
+            <div class="cb-daily-card__content">
+              <div class="cb-daily-card__title">${dailyCardTitle}</div>
+              <div class="cb-daily-card__meta">
+                <span>${dailySub}</span>
+                <span class="cb-daily-card__counter">Доступно: ${dailyLeft}</span>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="cb-home-section">
-          <div class="cb-home-section__title">🎮 ${modesTitle}</div>
+        <div class="cb-modes-panel">
+          <div class="cb-card-header-ribbon">
+            <span class="cb-card-header-ribbon__title">${modesHeader}</span>
+          </div>
           <div class="cb-home-modes-grid">
-            <button type="button" class="cb-home-mode-tile cb-online-mode-tile--duel" id="cb-home-alias-btn">
-              <span class="cb-home-mode-tile__ico">🎭</span>
+            <button type="button" class="cb-home-mode-tile cb-interactive-card" id="cb-home-alias-btn">
+              <span class="cb-home-mode-tile__badge" aria-hidden="true">💬⚡</span>
               <span class="cb-home-mode-tile__title">${aliasTitle}</span>
               <span class="cb-home-mode-tile__desc">${aliasDesc}</span>
-              <span class="cb-online-mode-tile__arr">›</span>
             </button>
 
-            <button type="button" class="cb-home-mode-tile cb-online-mode-tile--tourn" id="cb-home-tournament-btn">
-              <span class="cb-home-mode-tile__ico">🏆</span>
+            <button type="button" class="cb-home-mode-tile cb-interactive-card" id="cb-home-tournament-btn">
+              <span class="cb-home-mode-tile__badge" aria-hidden="true">🏅👑</span>
               <span class="cb-home-mode-tile__title">${tournamentTitle}</span>
               <span class="cb-home-mode-tile__desc">${tournamentDesc}</span>
-              <span class="cb-online-mode-tile__arr">›</span>
             </button>
           </div>
         </div>
       </div>
 
-      <div class="cb-mode-carousel" id="cb-home-carousel">
-        <button type="button" class="cb-mode-carousel__rect is-active" data-carousel-mode="offline">
-          ${offlineLabel}
-        </button>
-        <button type="button" class="cb-mode-carousel__rect" data-carousel-mode="online">
-          ${onlineLabel}
-        </button>
+      <div class="cb-mode-carousel" id="cb-home-carousel" aria-hidden="true">
+        <span class="cb-mode-carousel__bar is-active" data-carousel-mode="offline"></span>
+        <span class="cb-mode-carousel__bar" data-carousel-mode="online"></span>
       </div>
     </div>
   `;
@@ -397,33 +414,36 @@ export function renderHomeBlock({
     }
   });
 
-  carouselEl?.querySelector('[data-carousel-mode="online"]')?.addEventListener("click", () => {
-    if (typeof onSwitchToOnline === "function") {
-      onSwitchToOnline();
-    }
-  });
-
-  container.querySelector("#cb-home-league-btn")?.addEventListener("click", () => {
+  container.querySelector("#cb-home-league-btn")?.addEventListener("click", (e) => {
+    e.stopPropagation();
     if (typeof onOpenLeagues === "function") {
       onOpenLeagues();
     }
   });
 
-  container.querySelector("#cb-home-settings")?.addEventListener("click", () => {
+  container.querySelector("#cb-home-settings")?.addEventListener("click", (e) => {
+    e.stopPropagation();
     if (typeof onOpenSettings === "function") onOpenSettings();
-  });
-
-  container.querySelector("#cb-home-all-stories")?.addEventListener("click", () => {
-    if (typeof onOpenCampaign === "function") onOpenCampaign(activeStory.id);
   });
 
   container.querySelector("#cb-home-campaign-card")?.addEventListener("click", () => {
     if (typeof onOpenCampaign === "function") onOpenCampaign(activeStory.id);
   });
 
-  container.querySelector("#cb-home-campaign-btn")?.addEventListener("click", (e) => {
-    e.stopPropagation();
-    if (typeof onOpenCampaign === "function") onOpenCampaign(activeStory.id);
+  container.querySelector("#cb-home-daily-card")?.addEventListener("click", () => {
+    if (typeof onOpenEmojiLobby === "function") {
+      onOpenEmojiLobby({ remaining: dailyLeft });
+      return;
+    }
+    renderEmojiLobbyBlock({
+      container,
+      playerState,
+      onBack: () => renderHomeBlock(props),
+      onOpenSettings,
+      onDailyProgressChange: ({ remaining }) => {
+        playerState.dailyEmojiLeft = remaining;
+      }
+    });
   });
 
   container.querySelector("#cb-home-alias-btn")?.addEventListener("click", () => {

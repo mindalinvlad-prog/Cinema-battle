@@ -4,6 +4,7 @@ import { CAMPAIGN_STORIES, getStoryOscarsSummary, isStoryUnlocked } from "./game
 import { TEN_LEAGUES, resolveTenLeague, applyMatchRating } from "./game-engine/ratingSystem.js";
 import { createSettingsBlock } from "./blocks/settings/settingsBlock.js";
 import { renderHomeBlock } from "./blocks/home/homeBlock.js";
+import { renderEmojiLobbyBlock } from "./blocks/emojiLobby/emojiLobbyBlock.js";
 import { renderOnlineModesBlock } from "./blocks/onlineModes/onlineModesBlock.js";
 import { renderCampaignScreen } from "./ui-engine/offline/campaignScreen.js";
 import { renderMatchScreen } from "./ui-engine/offline/matchScreen.js";
@@ -16,14 +17,17 @@ const FALLBACK_DICTS = {
     freeBadge: "FREE",
     home: {
       continueTitle: "Кампания",
-      continueSub: "Продолжить прохождение",
+      continueSub: "Погружайся в культовые франшизы и сериалы",
+      dailyTitle: "Ежедневное задание",
+      dailyCardTitle: "Угадай фильм по эмодзи",
+      dailySub: "3 ребуса в день",
       allStories: "Все истории ›",
       playBtn: "Играть →",
       modesTitle: "Режимы игры",
       aliasTitle: "Элиас",
-      aliasDesc: "Объясняй фильмы на скорость",
+      aliasDesc: "Объясняй на скорость",
       tournamentTitle: "Турнир",
-      tournamentDesc: "Вечеринка на одном экране"
+      tournamentDesc: "Битва на одном экране"
     },
     settings: {
       title: "Настройки",
@@ -202,6 +206,7 @@ const settingsBlock = createSettingsBlock({
       ratingPoints: 0,
       tickets: 0,
       ticketBalance: 0,
+      dailyEmojiLeft: 3,
       campaignProgress: {},
       playedIds: []
     }));
@@ -336,6 +341,22 @@ function render() {
     return;
   }
 
+  if (activeScreen === "emoji_lobby") {
+    renderEmojiLobbyBlock({
+      container: appContainer,
+      playerState: state,
+      onBack: () => navigateTo("home"),
+      onOpenSettings: openSettings,
+      onDailyProgressChange: ({ remaining }) => {
+        store.update((prev) => ({
+          ...prev,
+          dailyEmojiLeft: remaining
+        }));
+      }
+    });
+    return;
+  }
+
   if (activeScreen === "campaign") {
     renderCampaignScreen({
       container: appContainer,
@@ -390,6 +411,7 @@ function render() {
     },
     i18n,
     onOpenCampaign: (storyId) => navigateTo("campaign", { storyId: storyId || getInitialActiveStoryId(state) }),
+    onOpenEmojiLobby: () => navigateTo("emoji_lobby"),
     onOpenAlias: () => navigateTo("alias"),
     onOpenTournament: () => navigateTo("tournament"),
     onOpenLeagues: () => navigateTo("online", { onlineView: "leagues" }),

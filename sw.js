@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cinema-battle-v26';
+const CACHE_NAME = 'cinema-battle-v27';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -14,6 +14,8 @@ const CORE_ASSETS = [
   './src/game-engine/store.js',
   './src/blocks/home/home.css',
   './src/blocks/home/homeBlock.js',
+  './src/blocks/emojiLobby/emojiLobby.css',
+  './src/blocks/emojiLobby/emojiLobbyBlock.js',
   './src/blocks/onlineModes/onlineModes.css',
   './src/blocks/onlineModes/onlineModesBlock.js',
   './src/blocks/onlineModes/onlineDuelBlock.js',
