@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cinema-battle-v27';
+const CACHE_NAME = 'cinema-battle-v28';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -21,6 +21,7 @@ const CORE_ASSETS = [
   './src/blocks/onlineModes/onlineDuelBlock.js',
   './src/blocks/onlineModes/onlineTournamentBlock.js',
   './src/blocks/settings/settingsBlock.js',
+  './src/ui-engine/components/ticketIcon.js',
   './src/ui-engine/offline/campaignScreen.js',
   './src/ui-engine/offline/matchScreen.js',
   './src/ui-engine/offline/offlineTournamentScreen.js'
