@@ -276,12 +276,16 @@ export function renderHomeBlock(props = {}) {
   );
   const dailyHeader = getText(i18n, "home.dailyTitle", "Ежедневное задание");
   const dailyCardTitle = getText(i18n, "home.dailyCardTitle", "Угадай фильм по эмодзи");
-  const dailySub = getText(i18n, "home.dailySub", "3 ребуса в день");
+  const dailySub = getText(
+    i18n,
+    "home.dailySub",
+    "Увлекательные ребусы о кино каждый день"
+  );
   const modesHeader = getText(i18n, "home.modesTitle", "Режимы игры");
   const aliasTitle = getText(i18n, "home.aliasTitle", "Элиас");
-  const aliasDesc = getText(i18n, "home.aliasDesc", "Объясняй на скорость");
+  const aliasDesc = getText(i18n, "home.aliasDesc", "Объясняй фильмы на скорость");
   const tournamentTitle = getText(i18n, "home.tournamentTitle", "Турнир");
-  const tournamentDesc = getText(i18n, "home.tournamentDesc", "Битва на одном экране");
+  const tournamentDesc = getText(i18n, "home.tournamentDesc", "Вечеринка на одном экране");
 
   const list = Array.isArray(stories) && stories.length > 0 ? stories : DEFAULT_STORIES;
   const activeStory =
@@ -303,7 +307,7 @@ export function renderHomeBlock(props = {}) {
   }).join("");
 
   container.innerHTML = `
-    <div class="cb-home-stage">
+    <div class="cb-home-stage cb-fullscreen-mode">
       <div class="cb-online-peek-layer" id="cb-home-online-peek" aria-hidden="true">
         <span class="cb-online-peek-layer__badge">ONLINE LOBBY</span>
         <div class="cb-online-peek-layer__card">
@@ -340,61 +344,57 @@ export function renderHomeBlock(props = {}) {
           <span class="cb-free-badge">${freeBadge}</span>
         </div>
 
-        <div class="cb-campaign-card cb-interactive-card" id="cb-home-campaign-card" role="button" tabindex="0">
-          <div class="cb-card-header-ribbon">
-            <span class="cb-card-header-ribbon__title">${campaignHeader}</span>
-            <span class="cb-card-header-ribbon__hint">PLAY</span>
-          </div>
-          <div class="cb-campaign-card__grid">
-            <div class="cb-campaign-card__art">
-              <span class="cb-campaign-card__art-icon">${activeStory.icon || "🏰"}</span>
-            </div>
-            <div class="cb-campaign-card__body">
-              <div class="cb-campaign-card__title">${activeStory.title}</div>
-              <div class="cb-campaign-card__sub">${activeStory.subtitle || campaignDesc}</div>
-              <div class="cb-campaign-card__pills">${stepPills}</div>
-              <div class="cb-campaign-card__stat">🏆 ${completedCount} / ${levelsCount} раундов</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="cb-daily-card cb-interactive-card" id="cb-home-daily-card" role="button" tabindex="0">
-          <div class="cb-card-header-ribbon">
-            <span class="cb-card-header-ribbon__title">${dailyHeader}</span>
-            <span class="cb-card-header-ribbon__hint">LOBBY</span>
-          </div>
-          <div class="cb-daily-card__row">
-            <div class="cb-daily-card__rebus" aria-hidden="true">
-              ${DAILY_REBUS_PREVIEW.map((em) => `<span>${em}</span>`).join("")}
-            </div>
-            <div class="cb-daily-card__content">
-              <div class="cb-daily-card__title">${dailyCardTitle}</div>
-              <div class="cb-daily-card__meta">
-                <span>${dailySub}</span>
-                <span class="cb-daily-card__counter">Доступно: ${dailyLeft}</span>
+        <section class="cb-section-block" aria-label="${campaignHeader}">
+          <div class="cb-section-heading">${campaignHeader}</div>
+          <div class="cb-campaign-card cb-interactive-card" id="cb-home-campaign-card" role="button" tabindex="0">
+            <div class="cb-campaign-card__grid">
+              <div class="cb-campaign-card__art">
+                <span class="cb-campaign-card__art-icon">${activeStory.icon || "🏰"}</span>
+              </div>
+              <div class="cb-campaign-card__body">
+                <div class="cb-campaign-card__title cb-card-glow-title">${activeStory.title}</div>
+                <div class="cb-campaign-card__sub">${activeStory.subtitle || campaignDesc}</div>
+                <div class="cb-campaign-card__pills">${stepPills}</div>
+                <div class="cb-campaign-card__stat">🏆 ${completedCount} / ${levelsCount} раундов</div>
               </div>
             </div>
           </div>
-        </div>
+        </section>
 
-        <div class="cb-modes-panel">
-          <div class="cb-card-header-ribbon">
-            <span class="cb-card-header-ribbon__title">${modesHeader}</span>
+        <section class="cb-section-block" aria-label="${dailyHeader}">
+          <div class="cb-section-heading">${dailyHeader}</div>
+          <div class="cb-daily-card cb-interactive-card" id="cb-home-daily-card" role="button" tabindex="0">
+            <div class="cb-daily-card__row">
+              <div class="cb-daily-card__rebus" aria-hidden="true">
+                ${DAILY_REBUS_PREVIEW.map((em) => `<span>${em}</span>`).join("")}
+              </div>
+              <div class="cb-daily-card__content">
+                <div class="cb-daily-card__title cb-card-glow-title">${dailyCardTitle}</div>
+                <div class="cb-daily-card__sub">${dailySub}</div>
+                <div class="cb-daily-card__meta">
+                  <span class="cb-daily-card__counter">Доступно: ${dailyLeft}</span>
+                </div>
+              </div>
+            </div>
           </div>
+        </section>
+
+        <section class="cb-section-block" aria-label="${modesHeader}">
+          <div class="cb-section-heading">${modesHeader}</div>
           <div class="cb-home-modes-grid">
             <button type="button" class="cb-home-mode-tile cb-interactive-card" id="cb-home-alias-btn">
               <span class="cb-home-mode-tile__badge" aria-hidden="true">💬⚡</span>
-              <span class="cb-home-mode-tile__title">${aliasTitle}</span>
+              <span class="cb-home-mode-tile__title cb-card-glow-title">${aliasTitle}</span>
               <span class="cb-home-mode-tile__desc">${aliasDesc}</span>
             </button>
 
             <button type="button" class="cb-home-mode-tile cb-interactive-card" id="cb-home-tournament-btn">
               <span class="cb-home-mode-tile__badge" aria-hidden="true">🏅👑</span>
-              <span class="cb-home-mode-tile__title">${tournamentTitle}</span>
+              <span class="cb-home-mode-tile__title cb-card-glow-title">${tournamentTitle}</span>
               <span class="cb-home-mode-tile__desc">${tournamentDesc}</span>
             </button>
           </div>
-        </div>
+        </section>
       </div>
 
       <div class="cb-mode-carousel" id="cb-home-carousel" aria-hidden="true">
