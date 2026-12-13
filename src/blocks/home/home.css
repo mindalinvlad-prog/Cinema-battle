@@ -3,9 +3,36 @@
   width: 100%;
   min-height: 100dvh;
   overflow-x: hidden;
-  background: radial-gradient(ellipse 95% 40% at 50% 0%, #103d2b 0%, #072116 55%, #04140e 100%);
+  background-color: #04120d;
+  background-image:
+    radial-gradient(circle at 20% 18%, rgba(16, 88, 58, 0.58) 0%, rgba(4, 18, 13, 0) 52%),
+    radial-gradient(circle at 82% 28%, rgba(11, 68, 45, 0.52) 0%, rgba(4, 18, 13, 0) 55%),
+    radial-gradient(circle at 50% 82%, rgba(14, 76, 50, 0.42) 0%, rgba(4, 18, 13, 0) 60%),
+    linear-gradient(180deg, #071f15 0%, #04120d 55%, #020907 100%);
+  background-size: 160% 160%, 160% 160%, 150% 150%, 100% 100%;
+  background-position: 10% 10%, 90% 20%, 50% 90%, 0% 0%;
+  animation: cbEmeraldShift 14s ease-in-out infinite alternate;
   color: #f3fbf7;
   font-family: var(--font-body);
+}
+
+@keyframes cbEmeraldShift {
+  0% {
+    background-position: 12% 8%, 88% 18%, 45% 88%, 0% 0%;
+  }
+  50% {
+    background-position: 78% 22%, 22% 45%, 60% 72%, 0% 0%;
+  }
+  100% {
+    background-position: 35% 32%, 72% 12%, 30% 92%, 0% 0%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cb-home-stage {
+    animation: none;
+    background-position: 50% 0%, 80% 20%, 50% 85%, 0% 0%;
+  }
 }
 
 .cb-home-wrap {
@@ -17,6 +44,17 @@
   display: flex;
   flex-direction: column;
   gap: 11px;
+}
+
+/* Объёмный 3D-вид эмодзи */
+.cb-3d-emoji {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transform: perspective(260px) translateZ(6px) rotateX(6deg);
+  filter:
+    drop-shadow(0 5px 7px rgba(0, 0, 0, 0.55))
+    drop-shadow(0 1px 0 rgba(255, 255, 255, 0.25));
 }
 
 /* Шапка */
@@ -34,8 +72,15 @@
 }
 
 .cb-top-brand__emoji {
-  font-size: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   line-height: 1;
+}
+
+.cb-filmstrip-cb {
+  display: block;
+  filter: drop-shadow(0 3px 8px rgba(46, 229, 132, 0.35));
 }
 
 .cb-top-brand__text {
@@ -52,19 +97,22 @@
   color: #ffffff;
 }
 
+/* Только шестерёнка без круга */
 .cb-gear-btn {
-  width: 36px;
-  height: 36px;
-  border-radius: 999px;
-  border: 1.5px solid var(--yellow-light);
-  background: rgba(32, 27, 4, 0.92);
+  width: auto;
+  height: auto;
+  padding: 4px;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
   color: var(--yellow);
-  font-size: 18px;
+  font-size: 24px;
   line-height: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: var(--yellow-glow);
+  text-shadow: 0 0 12px rgba(250, 204, 21, 0.55), 0 2px 4px rgba(0, 0, 0, 0.65);
   cursor: pointer;
 }
 
@@ -183,8 +231,9 @@
   text-shadow: 0 0 10px rgba(46, 229, 132, 0.35);
 }
 
-/* Карточка кампании */
-.cb-campaign-card {
+/* Единая лимонно-жёлтая окантовка у карточки кампании и ежедневного задания */
+.cb-campaign-card,
+.cb-daily-card {
   border-radius: 20px;
   padding: 12px;
   background: var(--card-grad);
@@ -212,7 +261,7 @@
 }
 
 .cb-campaign-card__art-icon {
-  font-size: 42px;
+  font-size: 44px;
 }
 
 .cb-campaign-card__title {
@@ -261,33 +310,25 @@
   color: #d1fae5;
 }
 
-/* Карточка ежедневного задания */
-.cb-daily-card {
-  border-radius: 20px;
-  padding: 12px;
-  background: var(--card-grad);
-  border: 1.5px solid var(--lemon);
-  box-shadow: var(--lemon-glow);
-  cursor: pointer;
-}
-
 .cb-daily-card__row {
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
+/* Только эмодзи без квадратной плашки */
 .cb-daily-card__rebus {
-  width: 94px;
-  height: 82px;
-  border-radius: 14px;
-  background: #051710;
-  border: 1px solid rgba(46, 229, 132, 0.35);
+  width: auto;
+  height: auto;
+  padding: 4px 2px;
+  border-radius: 0;
+  background: transparent;
+  border: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 4px;
-  font-size: 23px;
+  font-size: 25px;
   flex-shrink: 0;
 }
 
