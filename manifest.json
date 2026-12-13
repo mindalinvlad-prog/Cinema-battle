@@ -1,0 +1,29 @@
+{
+  "name": "Cinema Battle",
+  "short_name": "CinemaBattle",
+  "description": "Увлекательная игра-викторина и кинобаттл для проверки знаний о фильмах, актерах и кинематографе.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#041710",
+  "theme_color": "#041710",
+  "lang": "ru",
+  "dir": "auto",
+  "categories": ["entertainment", "games"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

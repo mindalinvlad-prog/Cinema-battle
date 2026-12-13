@@ -1,0 +1,120 @@
+.cb-tourn-block {
+  padding: 12px 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cb-tourn-role-switch {
+  display: inline-flex;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 12px;
+  background: rgba(9, 25, 20, 0.92);
+  border: 1px solid rgba(145, 225, 185, 0.16);
+}
+
+.cb-tourn-role-btn {
+  padding: 6px 12px;
+  border-radius: 9px;
+  border: none;
+  background: transparent;
+  color: #93b5a6;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.cb-tourn-role-btn.is-active {
+  background: #38e57a;
+  color: #052110;
+}
+
+.cb-tourn-card {
+  padding: 14px;
+  border-radius: 20px;
+  background: rgba(11, 31, 25, 0.92);
+  border: 1px solid rgba(145, 225, 185, 0.16);
+}
+
+.cb-tourn-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.cb-tourn-sub {
+  font-size: 12px;
+  color: #93b5a6;
+  margin-top: 3px;
+}
+
+.cb-tourn-rules {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #e6f4ee;
+}
+
+.cb-tourn-roster {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cb-tourn-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: rgba(15, 40, 32, 0.9);
+  border: 1px solid rgba(145, 225, 185, 0.16);
+}
+
+.cb-tourn-row.is-buzzed {
+  border-color: #facc15;
+}
+
+.cb-tourn-pts-ctrl {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cb-tourn-step {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  border: 1px solid rgba(145, 225, 185, 0.22);
+  background: rgba(8, 22, 18, 0.9);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.cb-tourn-pts-val {
+  min-width: 28px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 900;
+  color: #fde047;
+}
+
+.cb-tourn-buzzer-btn {
+  width: 100%;
+  padding: 20px 16px;
+  border-radius: 22px;
+  border: none;
+  background: linear-gradient(180deg, #facc15, #ca8a04);
+  color: #1a1200;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+}

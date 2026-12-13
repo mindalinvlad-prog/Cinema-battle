@@ -1,0 +1,4898 @@
+[
+  {
+    "id": "mov_inception_2010",
+    "type": "movie",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "scifi",
+      "thriller"
+    ],
+    "franchises": [
+      "inception_universe"
+    ],
+    "year": 2010,
+    "difficulty": 1,
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какой предмет служит тотемом главному герою фильма «Начало»?",
+            "uk": "Який предмет є тотемом головного героя фільму «Початок»?",
+            "pl": "Jaki przedmiot jest totemem głównego bohatera filmu „Incepcja”?",
+            "en": "What object serves as the protagonist's totem in Inception?",
+            "de": "Welcher Gegenstand dient dem Protagonisten in Inception als Totem?",
+            "fr": "Quel objet sert de totem au protagoniste dans Inception ?",
+            "es": "¿Qué objeto sirve como tótem al protagonista en Origen?"
+          },
+          "options": {
+            "ru": [
+              "Волчок",
+              "Серебряная монета",
+              "Карманные часы",
+              "Ключ от сейфа"
+            ],
+            "uk": [
+              "Дзиґа",
+              "Срібна монета",
+              "Кишеньковий годинник",
+              "Ключ від сейфа"
+            ],
+            "pl": [
+              "Bączek",
+              "Srebrna moneta",
+              "Zegarek kieszonkowy",
+              "Klucz do sejfu"
+            ],
+            "en": [
+              "Spinning top",
+              "Silver coin",
+              "Pocket watch",
+              "Safe key"
+            ],
+            "de": [
+              "Kreisel",
+              "Silbermünze",
+              "Taschenuhr",
+              "Tresorschlüssel"
+            ],
+            "fr": [
+              "Toupie",
+              "Pièce d'argent",
+              "Montre à gousset",
+              "Clé de coffre"
+            ],
+            "es": [
+              "Trompo",
+              "Moneda de plata",
+              "Reloj de bolsillo",
+              "Llave de caja fuerte"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как называется устройство, позволяющее связывать людей в общем сне?",
+            "uk": "Як називається пристрій, що дозволяє пов'язувати людей у спільному сні?",
+            "pl": "Jak nazywa się urządzenie pozwalające łączyć ludzi we wspólnym śnie?",
+            "en": "What is the device called that links people into a shared dream?",
+            "de": "Wie heißt das Gerät, das Menschen in einem gemeinsamen Traum verbindet?",
+            "fr": "Comment s'appelle l'appareil qui relie les gens dans un rêve partagé ?",
+            "es": "¿Cómo se llama el dispositivo que conecta a las personas en un sueño compartido?"
+          },
+          "options": {
+            "ru": [
+              "Портативный сомнамбулатор / кейс ПАСІВ",
+              "Нейрошлем «Морфей»",
+              "Квантовый проектор",
+              "Сонарный импульс"
+            ],
+            "uk": [
+              "Портативний кейс ПАСІВ",
+              "Нейрошолом «Морфей»",
+              "Квантовий проєктор",
+              "Сонарний імпульс"
+            ],
+            "pl": [
+              "Walizka PASIV",
+              "Hełm „Morfeusz”",
+              "Projektor kwantowy",
+              "Impuls sonarowy"
+            ],
+            "en": [
+              "PASIV portable briefcase",
+              "Morpheus neural helmet",
+              "Quantum projector",
+              "Sonar pulse"
+            ],
+            "de": [
+              "PASIV-Koffer",
+              "Morpheus-Helm",
+              "Quantenprojektor",
+              "Sonarpuls"
+            ],
+            "fr": [
+              "Mallette PASIV",
+              "Casque Morphée",
+              "Projecteur quantique",
+              "Impulsion sonar"
+            ],
+            "es": [
+              "Maletín PASIV",
+              "Casco Morfeo",
+              "Proyector cuántico",
+              "Pulso sonar"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    },
+    "i18n": {
+      "ru": {
+        "title": "Начало",
+        "aliases": [
+          "Инсепшн"
+        ],
+        "hints": [
+          "Сны внутри снов",
+          "Тотем-волчок"
+        ]
+      },
+      "uk": {
+        "title": "Початок",
+        "aliases": [],
+        "hints": [
+          "Сни всередині снів"
+        ]
+      },
+      "pl": {
+        "title": "Incepcja",
+        "aliases": [],
+        "hints": [
+          "Sny w snach"
+        ]
+      },
+      "en": {
+        "title": "Inception",
+        "aliases": [],
+        "hints": [
+          "Dreams within dreams"
+        ]
+      },
+      "de": {
+        "title": "Inception",
+        "aliases": [],
+        "hints": [
+          "Träume in Träumen"
+        ]
+      },
+      "fr": {
+        "title": "Inception",
+        "aliases": [],
+        "hints": [
+          "Rêves dans des rêves"
+        ]
+      },
+      "es": {
+        "title": "Origen",
+        "aliases": [
+          "Inception"
+        ],
+        "hints": [
+          "Sueños dentro de sueños"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mov_interstellar_2014",
+    "type": "movie",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "scifi",
+      "drama"
+    ],
+    "franchises": [
+      "interstellar_saga"
+    ],
+    "year": 2014,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Интерстеллар",
+        "aliases": [
+          "Межзвёздный"
+        ],
+        "hints": [
+          "Чёрная дыра Гаргантюа",
+          "Робот ТАРС"
+        ]
+      },
+      "uk": {
+        "title": "Інтерстеллар",
+        "aliases": [],
+        "hints": [
+          "Чорна діра Гаргантюа"
+        ]
+      },
+      "pl": {
+        "title": "Interstellar",
+        "aliases": [],
+        "hints": [
+          "Czarna dziura Gargantua"
+        ]
+      },
+      "en": {
+        "title": "Interstellar",
+        "aliases": [],
+        "hints": [
+          "Black hole Gargantua"
+        ]
+      },
+      "de": {
+        "title": "Interstellar",
+        "aliases": [],
+        "hints": [
+          "Schwarzes Loch Gargantua"
+        ]
+      },
+      "fr": {
+        "title": "Interstellar",
+        "aliases": [],
+        "hints": [
+          "Trou noir Gargantua"
+        ]
+      },
+      "es": {
+        "title": "Interstellar",
+        "aliases": [],
+        "hints": [
+          "Agujero negro Gargantúa"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как зовут робота из фильма «Интерстеллар», который сопровождает экипаж «Эндьюранс»?",
+            "uk": "Як звати робота з фільму «Інтерстеллар», який супроводжує екіпаж «Ендьюранс»?",
+            "pl": "Jak nazywa się robot z filmu „Interstellar”, który towarzyszy załodze Endurance?",
+            "en": "What is the name of the robot in Interstellar that accompanies the Endurance crew?",
+            "de": "Wie heißt der Roboter aus Interstellar, der die Endurance-Crew begleitet?",
+            "fr": "Comment s'appelle le robot dans Interstellar qui accompagne l'équipage de l'Endurance ?",
+            "es": "¿Cómo se llama el robot de Interstellar que acompaña a la tripulación del Endurance?"
+          },
+          "options": {
+            "ru": [
+              "ТАРС",
+              "ВАЛЛ-И",
+              "HAL 9000",
+              "R2-D2"
+            ],
+            "uk": [
+              "ТАРС",
+              "ВОЛЛ-І",
+              "HAL 9000",
+              "R2-D2"
+            ],
+            "pl": [
+              "TARS",
+              "WALL-E",
+              "HAL 9000",
+              "R2-D2"
+            ],
+            "en": [
+              "TARS",
+              "WALL-E",
+              "HAL 9000",
+              "R2-D2"
+            ],
+            "de": [
+              "TARS",
+              "WALL-E",
+              "HAL 9000",
+              "R2-D2"
+            ],
+            "fr": [
+              "TARS",
+              "WALL-E",
+              "HAL 9000",
+              "R2-D2"
+            ],
+            "es": [
+              "TARS",
+              "WALL-E",
+              "HAL 9000",
+              "R2-D2"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как называется сверхмассивная чёрная дыра в фильме «Интерстеллар»?",
+            "uk": "Як називається надмасивна чорна діра у фільмі «Інтерстеллар»?",
+            "pl": "Jak nazywa się supermasywna czarna dziura w filmie „Interstellar”?",
+            "en": "What is the name of the supermassive black hole in Interstellar?",
+            "de": "Wie heißt das supermassereiche Schwarze Loch in Interstellar?",
+            "fr": "Comment s'appelle le trou noir supermassif dans Interstellar ?",
+            "es": "¿Cómo se llama el agujero negro supermasivo en Interstellar?"
+          },
+          "options": {
+            "ru": [
+              "Гаргантюа",
+              "Пандора",
+              "Эдмундс",
+              "Миллер"
+            ],
+            "uk": [
+              "Ґаргантюа",
+              "Пандора",
+              "Едмундс",
+              "Міллер"
+            ],
+            "pl": [
+              "Gargantua",
+              "Pandora",
+              "Edmunds",
+              "Miller"
+            ],
+            "en": [
+              "Gargantua",
+              "Pandora",
+              "Edmunds",
+              "Miller"
+            ],
+            "de": [
+              "Gargantua",
+              "Pandora",
+              "Edmunds",
+              "Miller"
+            ],
+            "fr": [
+              "Gargantua",
+              "Pandora",
+              "Edmunds",
+              "Miller"
+            ],
+            "es": [
+              "Gargantua",
+              "Pandora",
+              "Edmunds",
+              "Miller"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "anim_shrek_2001",
+    "type": "animation",
+    "studios": [
+      "dreamworks"
+    ],
+    "genres": [
+      "comedy",
+      "adventure",
+      "fantasy"
+    ],
+    "franchises": [
+      "shrek_franchise"
+    ],
+    "year": 2001,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Шрек",
+        "aliases": [
+          "Шрэк"
+        ],
+        "hints": [
+          "Зелёный огр",
+          "Говорящий осёл"
+        ]
+      },
+      "uk": {
+        "title": "Шрек",
+        "aliases": [],
+        "hints": [
+          "Зелений огр",
+          "Віслюк"
+        ]
+      },
+      "pl": {
+        "title": "Shrek",
+        "aliases": [],
+        "hints": [
+          "Zielony ogr",
+          "Osioł"
+        ]
+      },
+      "en": {
+        "title": "Shrek",
+        "aliases": [],
+        "hints": [
+          "Green ogre",
+          "Talking donkey"
+        ]
+      },
+      "de": {
+        "title": "Shrek",
+        "aliases": [],
+        "hints": [
+          "Grüner Oger",
+          "Esel"
+        ]
+      },
+      "fr": {
+        "title": "Shrek",
+        "aliases": [],
+        "hints": [
+          "Ogre vert",
+          "Âne"
+        ]
+      },
+      "es": {
+        "title": "Shrek",
+        "aliases": [],
+        "hints": [
+          "Ogro verde",
+          "Asno"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Кто становится главным болтливым спутником Шрэка в первом мультфильме?",
+            "uk": "Хто стає головним балакучим супутником Шрека у першому мультфільмі?",
+            "pl": "Kto zostaje głównym gadatliwym towarzyszem Shreka w pierwszym filmie?",
+            "en": "Who becomes Shrek's main talkative companion in the first movie?",
+            "de": "Wer wird Shreks gesprächiger Begleiter im ersten Film?",
+            "fr": "Qui devient le compagnon bavard de Shrek dans le premier film ?",
+            "es": "¿Quién se convierte en el compañero hablador de Shrek en la primera película?"
+          },
+          "options": {
+            "ru": [
+              "Осёл",
+              "Кот в сапогах",
+              "Пряня",
+              "Волшебное зеркало"
+            ],
+            "uk": [
+              "Віслюк",
+              "Кіт у чоботях",
+              "Пряник",
+              "Чарівне дзеркало"
+            ],
+            "pl": [
+              "Osioł",
+              "Kot w butach",
+              "Ciastek",
+              "Magiczne lustro"
+            ],
+            "en": [
+              "Donkey",
+              "Puss in Boots",
+              "Gingy",
+              "Magic Mirror"
+            ],
+            "de": [
+              "Esel",
+              "Der gestiefelte Kater",
+              "Lebkuchenmann",
+              "Magischer Spiegel"
+            ],
+            "fr": [
+              "L'Âne",
+              "Le Chat potté",
+              "Ti' Biscuit",
+              "Miroir magique"
+            ],
+            "es": [
+              "Asno",
+              "El Gato con Botas",
+              "Jengibre",
+              "Espejo mágico"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Какую сладость печёт пряничный человечек Пряня в «Шрэке»?",
+            "uk": "Які ласощі пече пряниковий чоловічок Пряник у «Шреку»?",
+            "pl": "Jakie wypieki robi ludzik z piernika Ciastek w „Shreku”?",
+            "en": "What treat does Gingy the gingerbread man bake in Shrek?",
+            "de": "Welche Leckerei bäckt Lebkuchenmann Gingy in Shrek?",
+            "fr": "Quelle friandise prépare Ti' Biscuit dans Shrek ?",
+            "es": "¿Qué dulce hornea Jengibre en Shrek?"
+          },
+          "options": {
+            "ru": [
+              "Имбирные пряники",
+              "Яблочный пирог",
+              "Шоколадное печенье",
+              "Медовый торт"
+            ],
+            "uk": [
+              "Імбирні пряники",
+              "Яблучний пиріг",
+              "Шоколадне печиво",
+              "Медовий торт"
+            ],
+            "pl": [
+              "Pierniczki imbirowe",
+              "Szarlotkę",
+              "Ciasteczka czekoladowe",
+              "Tort miodowy"
+            ],
+            "en": [
+              "Gingerbread cookies",
+              "Apple pie",
+              "Chocolate cookies",
+              "Honey cake"
+            ],
+            "de": [
+              "Lebkuchen",
+              "Apfelkuchen",
+              "Schokoladenkekse",
+              "Honigkuchen"
+            ],
+            "fr": [
+              "Biscuits au gingembre",
+              "Tarte aux pommes",
+              "Biscuits au chocolat",
+              "Gâteau au miel"
+            ],
+            "es": [
+              "Galletas de jengibre",
+              "Tarta de manzana",
+              "Galletas de chocolate",
+              "Pastel de miel"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "anim_shrek_2_2004",
+    "type": "animation",
+    "studios": [
+      "dreamworks"
+    ],
+    "genres": [
+      "comedy",
+      "adventure",
+      "fantasy"
+    ],
+    "franchises": [
+      "shrek_franchise"
+    ],
+    "year": 2004,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Шрек 2",
+        "aliases": [
+          "Шрэк 2"
+        ],
+        "hints": [
+          "Кот в сапогах",
+          "Королевство Тридевять"
+        ]
+      },
+      "uk": {
+        "title": "Шрек 2",
+        "aliases": [],
+        "hints": [
+          "Кіт у чоботях"
+        ]
+      },
+      "pl": {
+        "title": "Shrek 2",
+        "aliases": [],
+        "hints": [
+          "Kot w butach"
+        ]
+      },
+      "en": {
+        "title": "Shrek 2",
+        "aliases": [],
+        "hints": [
+          "Puss in Boots"
+        ]
+      },
+      "de": {
+        "title": "Shrek 2",
+        "aliases": [],
+        "hints": [
+          "Der gestiefelte Kater"
+        ]
+      },
+      "fr": {
+        "title": "Shrek 2",
+        "aliases": [],
+        "hints": [
+          "Le Chat potté"
+        ]
+      },
+      "es": {
+        "title": "Shrek 2",
+        "aliases": [],
+        "hints": [
+          "El Gato con Botas"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какой персонаж впервые присоединяется к команде в мультфильме «Шрек 2»?",
+            "uk": "Який персонаж вперше приєднується до команди у мультфільмі «Шрек 2»?",
+            "pl": "Jaka postać po raz pierwszy dołącza do drużyny w filmie „Shrek 2”?",
+            "en": "Which character first joins the group in Shrek 2?",
+            "de": "Welche Figur schließt sich in Shrek 2 neu der Gruppe an?",
+            "fr": "Quel personnage rejoint l'équipe dans Shrek 2 ?",
+            "es": "¿Qué personaje se une al grupo en Shrek 2?"
+          },
+          "options": {
+            "ru": [
+              "Кот в сапогах",
+              "Пиноккио",
+              "Три поросёнка",
+              "Серый Волк"
+            ],
+            "uk": [
+              "Кіт у чоботях",
+              "Піноккіо",
+              "Три поросята",
+              "Сірий Вовк"
+            ],
+            "pl": [
+              "Kot w butach",
+              "Pinokio",
+              "Trzy świnki",
+              "Wilk"
+            ],
+            "en": [
+              "Puss in Boots",
+              "Pinocchio",
+              "Three Little Pigs",
+              "Big Bad Wolf"
+            ],
+            "de": [
+              "Der gestiefelte Kater",
+              "Pinocchio",
+              "Drei Schweinchen",
+              "Der böse Wolf"
+            ],
+            "fr": [
+              "Le Chat potté",
+              "Pinocchio",
+              "Trois petits cochons",
+              "Le Grand Méchant Loup"
+            ],
+            "es": [
+              "El Gato con Botas",
+              "Pinocho",
+              "Tres cerditos",
+              "Lobo feroz"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как называется королевство родителей Фионы в «Шрэке 2»?",
+            "uk": "Як називається королівство батьків Фіони у «Шреку 2»?",
+            "pl": "Jak nazywa się królestwo rodziców Fiony w „Shreku 2”?",
+            "en": "What is the kingdom of Fiona's parents called in Shrek 2?",
+            "de": "Wie heißt das Königreich von Fionas Eltern in Shrek 2?",
+            "fr": "Comment s'appelle le royaume des parents de Fiona dans Shrek 2 ?",
+            "es": "¿Cómo se llama el reino de los padres de Fiona en Shrek 2?"
+          },
+          "options": {
+            "ru": [
+              "Тридевятое королевство",
+              "Дюлок",
+              "Атлантида",
+              "Аренделл"
+            ],
+            "uk": [
+              "Тридев'яте королівство",
+              "Дюлок",
+              "Атлантида",
+              "Еренделл"
+            ],
+            "pl": [
+              "Zasiedmiogród",
+              "Duloc",
+              "Atlantyda",
+              "Arendelle"
+            ],
+            "en": [
+              "Far Far Away",
+              "Duloc",
+              "Atlantis",
+              "Arendelle"
+            ],
+            "de": [
+              "Weit, weit weg",
+              "Duloc",
+              "Atlantis",
+              "Arendelle"
+            ],
+            "fr": [
+              "Fort, Fort Lointain",
+              "Duloc",
+              "Atlantide",
+              "Arendelle"
+            ],
+            "es": [
+              "Muy Muy Lejano",
+              "Duloc",
+              "Atlántida",
+              "Arendelle"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "anim_kung_fu_panda_2008",
+    "type": "animation",
+    "studios": [
+      "dreamworks"
+    ],
+    "genres": [
+      "comedy",
+      "adventure"
+    ],
+    "franchises": [
+      "kung_fu_panda"
+    ],
+    "year": 2008,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Кунг-фу панда",
+        "aliases": [
+          "Кунг-Фу Панда"
+        ],
+        "hints": [
+          "Воин Дракона По",
+          "Неистовая пятёрка"
+        ]
+      },
+      "uk": {
+        "title": "Кунг-фу панда",
+        "aliases": [],
+        "hints": [
+          "Воїн Дракона По"
+        ]
+      },
+      "pl": {
+        "title": "Kung Fu Panda",
+        "aliases": [],
+        "hints": [
+          "Smoczy Wojownik Po"
+        ]
+      },
+      "en": {
+        "title": "Kung Fu Panda",
+        "aliases": [],
+        "hints": [
+          "Dragon Warrior Po"
+        ]
+      },
+      "de": {
+        "title": "Kung Fu Panda",
+        "aliases": [],
+        "hints": [
+          "Drachenkrieger Po"
+        ]
+      },
+      "fr": {
+        "title": "Kung Fu Panda",
+        "aliases": [],
+        "hints": [
+          "Guerrier Dragon Po"
+        ]
+      },
+      "es": {
+        "title": "Kung Fu Panda",
+        "aliases": [],
+        "hints": [
+          "Guerrero Dragón Po"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как зовут главного героя мультфильма «Кунг-фу панда»?",
+            "uk": "Як звати головного героя мультфільму «Кунг-фу панда»?",
+            "pl": "Jak nazywa się główny bohater filmu „Kung Fu Panda”?",
+            "en": "What is the name of the main hero in Kung Fu Panda?",
+            "de": "Wie heißt der Hauptheld in Kung Fu Panda?",
+            "fr": "Comment s'appelle le héros principal de Kung Fu Panda ?",
+            "es": "¿Cómo se llama el héroe principal de Kung Fu Panda?"
+          },
+          "options": {
+            "ru": [
+              "По",
+              "Шифу",
+              "Тай Лунг",
+              "Шень"
+            ],
+            "uk": [
+              "По",
+              "Шіфу",
+              "Тай Лунг",
+              "Шень"
+            ],
+            "pl": [
+              "Po",
+              "Shifu",
+              "Tai Lung",
+              "Shen"
+            ],
+            "en": [
+              "Po",
+              "Shifu",
+              "Tai Lung",
+              "Shen"
+            ],
+            "de": [
+              "Po",
+              "Shifu",
+              "Tai Lung",
+              "Shen"
+            ],
+            "fr": [
+              "Po",
+              "Shifu",
+              "Tai Lung",
+              "Shen"
+            ],
+            "es": [
+              "Po",
+              "Shifu",
+              "Tai Lung",
+              "Shen"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Какое блюдо больше всего любит По в «Кунг-фу панде»?",
+            "uk": "Яку страву найбільше любить По у «Кунг-фу панді»?",
+            "pl": "Jakie danie najbardziej lubi Po w „Kung Fu Panda”?",
+            "en": "What food does Po love the most in Kung Fu Panda?",
+            "de": "Welches Essen liebt Po in Kung Fu Panda am meisten?",
+            "fr": "Quel plat Po préfère-t-il dans Kung Fu Panda ?",
+            "es": "¿Qué comida le gusta más a Po en Kung Fu Panda?"
+          },
+          "options": {
+            "ru": [
+              "Лапшу и паровые булочки",
+              "Пиццу",
+              "Суши",
+              "Бургеры"
+            ],
+            "uk": [
+              "Локшину та парові булочки",
+              "Піцу",
+              "Суші",
+              "Бургери"
+            ],
+            "pl": [
+              "Makaron i bułeczki na parze",
+              "Pizzę",
+              "Sushi",
+              "Burgery"
+            ],
+            "en": [
+              "Noodles and steamed buns",
+              "Pizza",
+              "Sushi",
+              "Burgers"
+            ],
+            "de": [
+              "Nudeln und Dampfnudeln",
+              "Pizza",
+              "Sushi",
+              "Burger"
+            ],
+            "fr": [
+              "Nouilles et brioches vapeur",
+              "Pizza",
+              "Sushi",
+              "Burgers"
+            ],
+            "es": [
+              "Fideos y bollos al vapor",
+              "Pizza",
+              "Sushi",
+              "Hamburguesas"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "anim_how_to_train_dragon_2010",
+    "type": "animation",
+    "studios": [
+      "dreamworks"
+    ],
+    "genres": [
+      "adventure",
+      "fantasy"
+    ],
+    "franchises": [
+      "httyd"
+    ],
+    "year": 2010,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Как приручить дракона",
+        "aliases": [],
+        "hints": [
+          "Беззубик",
+          "Остров Олух"
+        ]
+      },
+      "uk": {
+        "title": "Як приборкати дракона",
+        "aliases": [],
+        "hints": [
+          "Беззубик"
+        ]
+      },
+      "pl": {
+        "title": "Jak wytresować smoka",
+        "aliases": [],
+        "hints": [
+          "Szczerbatek"
+        ]
+      },
+      "en": {
+        "title": "How to Train Your Dragon",
+        "aliases": [],
+        "hints": [
+          "Toothless",
+          "Berk"
+        ]
+      },
+      "de": {
+        "title": "Drachenzähmen leicht gemacht",
+        "aliases": [],
+        "hints": [
+          "Ohnezahn"
+        ]
+      },
+      "fr": {
+        "title": "Dragons",
+        "aliases": [],
+        "hints": [
+          "Krokmou"
+        ]
+      },
+      "es": {
+        "title": "Cómo entrenar a tu dragón",
+        "aliases": [],
+        "hints": [
+          "Desdentao"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как зовут дракона Ночную Фурию, с которым подружился Иккинг?",
+            "uk": "Як звати дракона Нічну Фурію, з яким подружився Гикавка?",
+            "pl": "Jak nazywa się smok Nocna Furia, z którym zaprzyjaźnił się Czkawka?",
+            "en": "What is the name of the Night Fury dragon that befriends Hiccup?",
+            "de": "Wie heißt der Nachtschatten-Drache, mit dem sich Hicks anfreundet?",
+            "fr": "Comment s'appelle le dragon Furie Nocturne qui devient l'ami d'Harold ?",
+            "es": "¿Cómo se llama el dragón Furia Nocturna que se hace amigo de Hipo?"
+          },
+          "options": {
+            "ru": [
+              "Беззубик",
+              "Громгильда",
+              "Кривоклык",
+              "Сарделька"
+            ],
+            "uk": [
+              "Беззубик",
+              "Громгільда",
+              "Кривоклик",
+              "Сарделька"
+            ],
+            "pl": [
+              "Szczerbatek",
+              "Wichura",
+              "Hakoząb",
+              "Sztukamięs"
+            ],
+            "en": [
+              "Toothless",
+              "Stormfly",
+              "Hookfang",
+              "Meatlug"
+            ],
+            "de": [
+              "Ohnezahn",
+              "Sturmpfeil",
+              "Hakenzahn",
+              "Fleischklops"
+            ],
+            "fr": [
+              "Krokmou",
+              "Tempête",
+              "Krochefer",
+              "Gros-Tas"
+            ],
+            "es": [
+              "Desdentao",
+              "Tormenta",
+              "Garfio",
+              "Albóndiga"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как называется остров викингов в мультфильме «Как приручить дракона»?",
+            "uk": "Як називається острів вікінгів у мультфільмі «Як приборкати дракона»?",
+            "pl": "Jak nazywa się wyspa wikingów w filmie „Jak wytresować smoka”?",
+            "en": "What is the name of the Viking island in How to Train Your Dragon?",
+            "de": "Wie heißt die Wikingerinsel in Drachenzähmen leicht gemacht?",
+            "fr": "Comment s'appelle l'île des Vikings dans Dragons ?",
+            "es": "¿Cómo se llama la isla de los vikingos en Cómo entrenar a tu dragón?"
+          },
+          "options": {
+            "ru": [
+              "Олух",
+              "Тортуга",
+              "Кронос",
+              "Асгард"
+            ],
+            "uk": [
+              "Олух",
+              "Тортуга",
+              "Кронос",
+              "Асгард"
+            ],
+            "pl": [
+              "Berk",
+              "Tortuga",
+              "Kronos",
+              "Asgard"
+            ],
+            "en": [
+              "Berk",
+              "Tortuga",
+              "Kronos",
+              "Asgard"
+            ],
+            "de": [
+              "Berk",
+              "Tortuga",
+              "Kronos",
+              "Asgard"
+            ],
+            "fr": [
+              "Beurk",
+              "Tortuga",
+              "Kronos",
+              "Asgard"
+            ],
+            "es": [
+              "Mema",
+              "Tortuga",
+              "Cronos",
+              "Asgard"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_dark_knight_2008",
+    "type": "movie",
+    "studios": [
+      "dc",
+      "warner"
+    ],
+    "genres": [
+      "thriller",
+      "drama"
+    ],
+    "franchises": [
+      "dark_knight_trilogy"
+    ],
+    "year": 2008,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Тёмный рыцарь",
+        "aliases": [
+          "Темный рыцарь"
+        ],
+        "hints": [
+          "Готэм",
+          "Джокер"
+        ]
+      },
+      "uk": {
+        "title": "Темний лицар",
+        "aliases": [],
+        "hints": [
+          "Готем",
+          "Джокер"
+        ]
+      },
+      "pl": {
+        "title": "Mroczny Rycerz",
+        "aliases": [],
+        "hints": [
+          "Gotham",
+          "Joker"
+        ]
+      },
+      "en": {
+        "title": "The Dark Knight",
+        "aliases": [],
+        "hints": [
+          "Gotham",
+          "Joker"
+        ]
+      },
+      "de": {
+        "title": "The Dark Knight",
+        "aliases": [],
+        "hints": [
+          "Gotham",
+          "Joker"
+        ]
+      },
+      "fr": {
+        "title": "The Dark Knight",
+        "aliases": [],
+        "hints": [
+          "Gotham",
+          "Joker"
+        ]
+      },
+      "es": {
+        "title": "El caballero oscuro",
+        "aliases": [],
+        "hints": [
+          "Gotham",
+          "Joker"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "В каком городе разворачивается действие фильма «Тёмный рыцарь»?",
+            "uk": "У якому місті розгортаються події фільму «Темний лицар»?",
+            "pl": "W jakim mieście rozgrywa się akcja filmu „Mroczny Rycerz”?",
+            "en": "In which city does The Dark Knight take place?",
+            "de": "In welcher Stadt spielt The Dark Knight?",
+            "fr": "Dans quelle ville se déroule The Dark Knight ?",
+            "es": "¿En qué ciudad se desarrolla El caballero oscuro?"
+          },
+          "options": {
+            "ru": [
+              "Готэм",
+              "Метрополис",
+              "Стар-Сити",
+              "Сентрал-Сити"
+            ],
+            "uk": [
+              "Готем",
+              "Метрополіс",
+              "Стар-Сіті",
+              "Сентрал-Сіті"
+            ],
+            "pl": [
+              "Gotham",
+              "Metropolis",
+              "Star City",
+              "Central City"
+            ],
+            "en": [
+              "Gotham",
+              "Metropolis",
+              "Star City",
+              "Central City"
+            ],
+            "de": [
+              "Gotham",
+              "Metropolis",
+              "Star City",
+              "Central City"
+            ],
+            "fr": [
+              "Gotham",
+              "Metropolis",
+              "Star City",
+              "Central City"
+            ],
+            "es": [
+              "Gotham",
+              "Metrópolis",
+              "Star City",
+              "Central City"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Кто является главным антагонистом Бэтмена в фильме «Тёмный рыцарь»?",
+            "uk": "Хто є головним антагоністом Бетмена у фільмі «Темний лицар»?",
+            "pl": "Kto jest głównym przeciwnikiem Batmana w filmie „Mroczny Rycerz”?",
+            "en": "Who is Batman's main antagonist in The Dark Knight?",
+            "de": "Wer ist Batmans Hauptgegner in The Dark Knight?",
+            "fr": "Qui est le principal adversaire de Batman dans The Dark Knight ?",
+            "es": "¿Quién es el principal antagonista de Batman en El caballero oscuro?"
+          },
+          "options": {
+            "ru": [
+              "Джокер",
+              "Лекс Лютор",
+              "Брейниак",
+              "Синестро"
+            ],
+            "uk": [
+              "Джокер",
+              "Лекс Лютор",
+              "Брейніак",
+              "Сінестро"
+            ],
+            "pl": [
+              "Joker",
+              "Lex Luthor",
+              "Brainiac",
+              "Sinestro"
+            ],
+            "en": [
+              "The Joker",
+              "Lex Luthor",
+              "Brainiac",
+              "Sinestro"
+            ],
+            "de": [
+              "Der Joker",
+              "Lex Luthor",
+              "Brainiac",
+              "Sinestro"
+            ],
+            "fr": [
+              "Le Joker",
+              "Lex Luthor",
+              "Brainiac",
+              "Sinestro"
+            ],
+            "es": [
+              "El Joker",
+              "Lex Luthor",
+              "Brainiac",
+              "Sinestro"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_avengers_2012",
+    "type": "movie",
+    "studios": [
+      "marvel",
+      "disney"
+    ],
+    "genres": [
+      "adventure",
+      "scifi"
+    ],
+    "franchises": [
+      "avengers_saga"
+    ],
+    "year": 2012,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Мстители",
+        "aliases": [],
+        "hints": [
+          "Команда супергероев",
+          "Локи"
+        ]
+      },
+      "uk": {
+        "title": "Месники",
+        "aliases": [],
+        "hints": [
+          "Команда супергероїв"
+        ]
+      },
+      "pl": {
+        "title": "Avengers",
+        "aliases": [],
+        "hints": [
+          "Drużyna superbohaterów"
+        ]
+      },
+      "en": {
+        "title": "The Avengers",
+        "aliases": [],
+        "hints": [
+          "Superhero team"
+        ]
+      },
+      "de": {
+        "title": "Marvel's The Avengers",
+        "aliases": [],
+        "hints": [
+          "Superhelden-Team"
+        ]
+      },
+      "fr": {
+        "title": "Avengers",
+        "aliases": [],
+        "hints": [
+          "Équipe de super-héros"
+        ]
+      },
+      "es": {
+        "title": "Los Vengadores",
+        "aliases": [],
+        "hints": [
+          "Equipo de superhéroes"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какой артефакт пытается заполучить Локи в фильме «Мстители» (2012)?",
+            "uk": "Який артефакт намагається здобути Локі у фільмі «Месники» (2012)?",
+            "pl": "Jaki artefakt próbuje zdobyć Loki w filmie „Avengers” (2012)?",
+            "en": "Which artifact does Loki seek in The Avengers (2012)?",
+            "de": "Welches Artefakt sucht Loki in Marvel's The Avengers (2012)?",
+            "fr": "Quel artefact Loki convoite-t-il dans Avengers (2012) ?",
+            "es": "¿Qué artefacto busca Loki en Los Vengadores (2012)?"
+          },
+          "options": {
+            "ru": [
+              "Тессеракт",
+              "Молот Тора",
+              "Щит Капитана Америки",
+              "Глаз Агамотто"
+            ],
+            "uk": [
+              "Тессеракт",
+              "Молот Тора",
+              "Щит Капітана Америки",
+              "Око Агамотто"
+            ],
+            "pl": [
+              "Tesserakt",
+              "Młot Thora",
+              "Tarcza Kapitana Ameryki",
+              "Oko Agamotto"
+            ],
+            "en": [
+              "The Tesseract",
+              "Thor's Hammer",
+              "Captain America's Shield",
+              "Eye of Agamotto"
+            ],
+            "de": [
+              "Der Tesserakt",
+              "Thors Hammer",
+              "Captain Americas Schild",
+              "Auge von Agamotto"
+            ],
+            "fr": [
+              "Le Tesseract",
+              "Marteau de Thor",
+              "Bouclier de Captain America",
+              "Œil d'Agamotto"
+            ],
+            "es": [
+              "El Teseracto",
+              "Martillo de Thor",
+              "Escudo del Capitán América",
+              "Ojo de Agamotto"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Кто собирает команду Мстителей в одноимённом фильме 2012 года?",
+            "uk": "Хто збирає команду Месників в однойменному фільмі 2012 року?",
+            "pl": "Kto powołuje drużynę Avengers w filmie z 2012 roku?",
+            "en": "Who brings the Avengers team together in the 2012 film?",
+            "de": "Wer führt das Avengers-Team im Film von 2012 zusammen?",
+            "fr": "Qui réunit l'équipe des Avengers dans le film de 2012 ?",
+            "es": "¿Quién reúne al equipo de los Vengadores en la película de 2012?"
+          },
+          "options": {
+            "ru": [
+              "Ник Фьюри",
+              "Джей Джей Джона Джеймсон",
+              "Сплинтер",
+              "Альфред Пенниворт"
+            ],
+            "uk": [
+              "Нік Ф'юрі",
+              "Джей Джей Джона Джеймсон",
+              "Сплінтер",
+              "Альфред Пенніворт"
+            ],
+            "pl": [
+              "Nick Fury",
+              "J. Jonah Jameson",
+              "Splinter",
+              "Alfred Pennyworth"
+            ],
+            "en": [
+              "Nick Fury",
+              "J. Jonah Jameson",
+              "Splinter",
+              "Alfred Pennyworth"
+            ],
+            "de": [
+              "Nick Fury",
+              "J. Jonah Jameson",
+              "Splinter",
+              "Alfred Pennyworth"
+            ],
+            "fr": [
+              "Nick Fury",
+              "J. Jonah Jameson",
+              "Splinter",
+              "Alfred Pennyworth"
+            ],
+            "es": [
+              "Nick Fury",
+              "J. Jonah Jameson",
+              "Splinter",
+              "Alfred Pennyworth"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_titanic_1997",
+    "type": "movie",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "drama"
+    ],
+    "franchises": [
+      "titanic_film"
+    ],
+    "year": 1997,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Титаник",
+        "aliases": [],
+        "hints": [
+          "Атлантический лайнер",
+          "Сердце океана"
+        ]
+      },
+      "uk": {
+        "title": "Титанік",
+        "aliases": [],
+        "hints": [
+          "Океанський лайнер"
+        ]
+      },
+      "pl": {
+        "title": "Titanic",
+        "aliases": [],
+        "hints": [
+          "Transatlantyk"
+        ]
+      },
+      "en": {
+        "title": "Titanic",
+        "aliases": [],
+        "hints": [
+          "Ocean liner",
+          "Heart of the Ocean"
+        ]
+      },
+      "de": {
+        "title": "Titanic",
+        "aliases": [],
+        "hints": [
+          "Ozeandampfer"
+        ]
+      },
+      "fr": {
+        "title": "Titanic",
+        "aliases": [],
+        "hints": [
+          "Paquebot"
+        ]
+      },
+      "es": {
+        "title": "Titanic",
+        "aliases": [],
+        "hints": [
+          "Transatlántico"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как зовут главных героев фильма «Титаник» (1997)?",
+            "uk": "Як звати головних героїв фільму «Титанік» (1997)?",
+            "pl": "Jak mają na imię główni bohaterowie filmu „Titanic” (1997)?",
+            "en": "What are the names of the main characters in Titanic (1997)?",
+            "de": "Wie heißen die Hauptfiguren in Titanic (1997)?",
+            "fr": "Comment s'appellent les personnages principaux de Titanic (1997) ?",
+            "es": "¿Cómo se llaman los protagonistas de Titanic (1997)?"
+          },
+          "options": {
+            "ru": [
+              "Джек и Роза",
+              "Гарри и Салли",
+              "Тони и Мария",
+              "Ромео и Джульетта"
+            ],
+            "uk": [
+              "Джек і Роза",
+              "Гаррі і Саллі",
+              "Тоні і Марія",
+              "Ромео і Джульєтта"
+            ],
+            "pl": [
+              "Jack i Rose",
+              "Harry i Sally",
+              "Tony i Maria",
+              "Romeo i Julia"
+            ],
+            "en": [
+              "Jack and Rose",
+              "Harry and Sally",
+              "Tony and Maria",
+              "Romeo and Juliet"
+            ],
+            "de": [
+              "Jack und Rose",
+              "Harry und Sally",
+              "Tony und Maria",
+              "Romeo und Julia"
+            ],
+            "fr": [
+              "Jack et Rose",
+              "Harry et Sally",
+              "Tony et Marie",
+              "Roméo et Juliette"
+            ],
+            "es": [
+              "Jack y Rose",
+              "Harry y Sally",
+              "Tony y María",
+              "Romeo y Julieta"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как называется редкое украшение с синим камнем в фильме «Титаник»?",
+            "uk": "Як називається рідкісна прикраса з синім каменем у фільмі «Титанік»?",
+            "pl": "Jak nazywa się cenny naszyjnik z niebieskim kamieniem w filmie „Titanic”?",
+            "en": "What is the famous blue-diamond necklace called in Titanic?",
+            "de": "Wie heißt das berühmte Collier mit dem blauen Diamanten in Titanic?",
+            "fr": "Comment s'appelle le célèbre collier au diamant bleu dans Titanic ?",
+            "es": "¿Cómo se llama el famoso collar con diamante azul en Titanic?"
+          },
+          "options": {
+            "ru": [
+              "Сердце океана",
+              "Звезда морей",
+              "Слеза Атлантики",
+              "Корона глубин"
+            ],
+            "uk": [
+              "Серце океану",
+              "Зірка морів",
+              "Сльоза Атлантики",
+              "Корона глибин"
+            ],
+            "pl": [
+              "Serce oceanu",
+              "Gwiazda mórz",
+              "Łza Atlantyku",
+              "Korona głębin"
+            ],
+            "en": [
+              "Heart of the Ocean",
+              "Star of the Seas",
+              "Tear of the Atlantic",
+              "Crown of the Deep"
+            ],
+            "de": [
+              "Herz des Ozeans",
+              "Stern der Meere",
+              "Träne des Atlantiks",
+              "Krone der Tiefe"
+            ],
+            "fr": [
+              "Le Cœur de l'Océan",
+              "Étoile des mers",
+              "Larme de l'Atlantique",
+              "Couronne des abysses"
+            ],
+            "es": [
+              "El Corazón del Océano",
+              "Estrella de los mares",
+              "Lágrima del Atlántico",
+              "Corona de las profundidades"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_matrix_1999",
+    "type": "movie",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "scifi"
+    ],
+    "franchises": [
+      "matrix_saga"
+    ],
+    "year": 1999,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Матрица",
+        "aliases": [],
+        "hints": [
+          "Красная и синяя таблетка",
+          "Нео"
+        ]
+      },
+      "uk": {
+        "title": "Матриця",
+        "aliases": [],
+        "hints": [
+          "Червона та синя пігулка"
+        ]
+      },
+      "pl": {
+        "title": "Matrix",
+        "aliases": [],
+        "hints": [
+          "Czerwona i niebieska pigułka"
+        ]
+      },
+      "en": {
+        "title": "The Matrix",
+        "aliases": [],
+        "hints": [
+          "Red and blue pill",
+          "Neo"
+        ]
+      },
+      "de": {
+        "title": "Matrix",
+        "aliases": [],
+        "hints": [
+          "Rote und blaue Pille"
+        ]
+      },
+      "fr": {
+        "title": "Matrix",
+        "aliases": [],
+        "hints": [
+          "Pilule rouge et bleue"
+        ]
+      },
+      "es": {
+        "title": "Matrix",
+        "aliases": [],
+        "hints": [
+          "Píldora roja y azul"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какого цвета таблетки предлагает Морфеус Нео в фильме «Матрица»?",
+            "uk": "Якого кольору пігулки пропонує Морфеус Нео у фільмі «Матриця»?",
+            "pl": "Jakiego koloru tabletki proponuje Morfeusz Neo w filmie „Matrix”?",
+            "en": "What color pills does Morpheus offer Neo in The Matrix?",
+            "de": "Welche Farben haben die Pillen, die Morpheus Neo in Matrix anbietet?",
+            "fr": "De quelle couleur sont les pilules que Morpheus propose à Neo dans Matrix ?",
+            "es": "¿De qué color son las píldoras que Morfeo ofrece a Neo en Matrix?"
+          },
+          "options": {
+            "ru": [
+              "Красную и синюю",
+              "Зелёную и жёлтую",
+              "Белую и чёрную",
+              "Золотую и серебряную"
+            ],
+            "uk": [
+              "Червону та синю",
+              "Зелену та жовту",
+              "Білу та чорну",
+              "Золоту та срібну"
+            ],
+            "pl": [
+              "Czerwoną i niebieską",
+              "Zieloną i żółtą",
+              "Białą i czarną",
+              "Złotą i srebrną"
+            ],
+            "en": [
+              "Red and blue",
+              "Green and yellow",
+              "White and black",
+              "Gold and silver"
+            ],
+            "de": [
+              "Rot und blau",
+              "Grün und gelb",
+              "Weiß und schwarz",
+              "Gold und silber"
+            ],
+            "fr": [
+              "Rouge et bleue",
+              "Verte et jaune",
+              "Blanche et noire",
+              "Or et argent"
+            ],
+            "es": [
+              "Roja y azul",
+              "Verde y amarilla",
+              "Blanca y negra",
+              "Dorada y plateada"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как зовут хакера Томаса Андерсона в виртуальной реальности «Матрицы»?",
+            "uk": "Як звати хакера Томаса Андерсона у віртуальній реальності «Матриці»?",
+            "pl": "Jak nazywa się haker Thomas Anderson w wirtualnej rzeczywistości „Matrixa”?",
+            "en": "What is hacker Thomas Anderson's alias in The Matrix?",
+            "de": "Wie lautet der Alias des Hackers Thomas Anderson in Matrix?",
+            "fr": "Quel est le pseudonyme du hacker Thomas Anderson dans Matrix ?",
+            "es": "¿Cuál es el alias del hacker Thomas Anderson en Matrix?"
+          },
+          "options": {
+            "ru": [
+              "Нео",
+              "Сайфер",
+              "Танк",
+              "Апокалипсис"
+            ],
+            "uk": [
+              "Нео",
+              "Сайфер",
+              "Танк",
+              "Апокаліпсис"
+            ],
+            "pl": [
+              "Neo",
+              "Cypher",
+              "Tank",
+              "Apoc"
+            ],
+            "en": [
+              "Neo",
+              "Cypher",
+              "Tank",
+              "Apoc"
+            ],
+            "de": [
+              "Neo",
+              "Cypher",
+              "Tank",
+              "Apoc"
+            ],
+            "fr": [
+              "Neo",
+              "Cypher",
+              "Tank",
+              "Apoc"
+            ],
+            "es": [
+              "Neo",
+              "Cifra",
+              "Tanque",
+              "Apoc"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_forrest_gump_1994",
+    "type": "movie",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "drama",
+      "comedy"
+    ],
+    "franchises": [
+      "forrest_gump"
+    ],
+    "year": 1994,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Форрест Гамп",
+        "aliases": [
+          "Форест Гамп"
+        ],
+        "hints": [
+          "Коробка шоколадных конфет",
+          "Бег через страну"
+        ]
+      },
+      "uk": {
+        "title": "Форрест Гамп",
+        "aliases": [],
+        "hints": [
+          "Коробка шоколадних цукерок"
+        ]
+      },
+      "pl": {
+        "title": "Forrest Gump",
+        "aliases": [],
+        "hints": [
+          "Pudełko czekoladek"
+        ]
+      },
+      "en": {
+        "title": "Forrest Gump",
+        "aliases": [],
+        "hints": [
+          "Box of chocolates",
+          "Running across America"
+        ]
+      },
+      "de": {
+        "title": "Forrest Gump",
+        "aliases": [],
+        "hints": [
+          "Pralinenschachtel"
+        ]
+      },
+      "fr": {
+        "title": "Forrest Gump",
+        "aliases": [],
+        "hints": [
+          "Boîte de chocolats"
+        ]
+      },
+      "es": {
+        "title": "Forrest Gump",
+        "aliases": [],
+        "hints": [
+          "Caja de bombones"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "С чем сравнивается жизнь в известной фразе из фильма «Форрест Гамп»?",
+            "uk": "З чим порівнюється життя у відомій фразі з фільму «Форрест Гамп»?",
+            "pl": "Z czym porównywane jest życie w słynnym cytacie z filmu „Forrest Gump”?",
+            "en": "What is life compared to in the famous quote from Forrest Gump?",
+            "de": "Womit wird das Leben im berühmten Zitat aus Forrest Gump verglichen?",
+            "fr": "À quoi la vie est-elle comparée dans la célèbre réplique de Forrest Gump ?",
+            "es": "¿Con qué se compara la vida en la famosa frase de Forrest Gump?"
+          },
+          "options": {
+            "ru": [
+              "С коробкой шоколадных конфет",
+              "С длинной рекой",
+              "С книгой без конца",
+              "С горной тропой"
+            ],
+            "uk": [
+              "З коробкою шоколадних цукерок",
+              "З довгою річкою",
+              "З книгою без кінця",
+              "З гірською стежкою"
+            ],
+            "pl": [
+              "Z pudełkiem czekoladek",
+              "Z długą rzeką",
+              "Z niekończącą się książką",
+              "Z górską ścieżką"
+            ],
+            "en": [
+              "A box of chocolates",
+              "A long river",
+              "An endless book",
+              "A mountain trail"
+            ],
+            "de": [
+              "Mit einer Schachtel Pralinen",
+              "Mit einem langen Fluss",
+              "Mit einem endlosen Buch",
+              "Mit einem Bergpfad"
+            ],
+            "fr": [
+              "Une boîte de chocolats",
+              "Un long fleuve",
+              "Un livre sans fin",
+              "Un sentier de montagne"
+            ],
+            "es": [
+              "Una caja de bombones",
+              "Un río largo",
+              "Un libro sin fin",
+              "Un sendero de montaña"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как зовут друга Форреста со службы, который мечтал о креветочном бизнесе?",
+            "uk": "Як звати друга Форреста зі служби, який мріяв про креветковий бізнес?",
+            "pl": "Jak ma na imię przyjaciel Forresta z wojska, który marzył o biznesie krewetkowym?",
+            "en": "What is the name of Forrest's army friend who dreamed of a shrimp business?",
+            "de": "Wie heißt Forrests Armeefreund, der von einem Krabbengeschäft träumte?",
+            "fr": "Comment s'appelle l'ami de Forrest à l'armée qui rêvait d'une entreprise de crevettes ?",
+            "es": "¿Cómo se llama el amigo de Forrest en el ejército que soñaba con un negocio de camarones?"
+          },
+          "options": {
+            "ru": [
+              "Бабба",
+              "Дэн",
+              "Карл",
+              "Бен"
+            ],
+            "uk": [
+              "Бабба",
+              "Ден",
+              "Карл",
+              "Бен"
+            ],
+            "pl": [
+              "Bubba",
+              "Dan",
+              "Carl",
+              "Ben"
+            ],
+            "en": [
+              "Bubba",
+              "Dan",
+              "Carl",
+              "Ben"
+            ],
+            "de": [
+              "Bubba",
+              "Dan",
+              "Carl",
+              "Ben"
+            ],
+            "fr": [
+              "Bubba",
+              "Dan",
+              "Carl",
+              "Ben"
+            ],
+            "es": [
+              "Bubba",
+              "Dan",
+              "Carl",
+              "Ben"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_gladiator_2000",
+    "type": "movie",
+    "studios": [
+      "dreamworks"
+    ],
+    "genres": [
+      "adventure",
+      "drama"
+    ],
+    "franchises": [
+      "gladiator_saga"
+    ],
+    "year": 2000,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Гладиатор",
+        "aliases": [],
+        "hints": [
+          "Римский амфитеатр",
+          "Максимус"
+        ]
+      },
+      "uk": {
+        "title": "Гладіатор",
+        "aliases": [],
+        "hints": [
+          "Римська арена"
+        ]
+      },
+      "pl": {
+        "title": "Gladiator",
+        "aliases": [],
+        "hints": [
+          "Arena w Rzymie"
+        ]
+      },
+      "en": {
+        "title": "Gladiator",
+        "aliases": [],
+        "hints": [
+          "Roman arena",
+          "Maximus"
+        ]
+      },
+      "de": {
+        "title": "Gladiator",
+        "aliases": [],
+        "hints": [
+          "Römische Arena"
+        ]
+      },
+      "fr": {
+        "title": "Gladiator",
+        "aliases": [],
+        "hints": [
+          "Arène romaine"
+        ]
+      },
+      "es": {
+        "title": "Gladiator",
+        "aliases": [],
+        "hints": [
+          "Arena romana"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как зовут главного героя фильма «Гладиатор» (2000)?",
+            "uk": "Як звати головного героя фільму «Гладіатор» (2000)?",
+            "pl": "Jak nazywa się główny bohater filmu „Gladiator” (2000)?",
+            "en": "What is the name of the protagonist in Gladiator (2000)?",
+            "de": "Wie heißt der Hauptdarsteller/Protagonist in Gladiator (2000)?",
+            "fr": "Comment s'appelle le protagoniste de Gladiator (2000) ?",
+            "es": "¿Cómo se llama el protagonista de Gladiator (2000)?"
+          },
+          "options": {
+            "ru": [
+              "Максимус",
+              "Спартак",
+              "Ахилл",
+              "Леонид"
+            ],
+            "uk": [
+              "Максимус",
+              "Спартак",
+              "Ахілл",
+              "Леонід"
+            ],
+            "pl": [
+              "Maximus",
+              "Spartakus",
+              "Achilles",
+              "Leonidas"
+            ],
+            "en": [
+              "Maximus",
+              "Spartacus",
+              "Achilles",
+              "Leonidas"
+            ],
+            "de": [
+              "Maximus",
+              "Spartacus",
+              "Achilles",
+              "Leonidas"
+            ],
+            "fr": [
+              "Maximus",
+              "Spartacus",
+              "Achille",
+              "Léonidas"
+            ],
+            "es": [
+              "Máximo",
+              "Espartaco",
+              "Aquiles",
+              "Leónidas"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "В какой империи разворачивается сюжет фильма «Гладиатор»?",
+            "uk": "У якій імперії розгортається сюжет фільму «Гладіатор»?",
+            "pl": "W jakim imperium rozgrywa się akcja filmu „Gladiator”?",
+            "en": "In which empire does Gladiator take place?",
+            "de": "In welchem Imperium spielt Gladiator?",
+            "fr": "Dans quel empire se déroule Gladiator ?",
+            "es": "¿En qué imperio transcurre Gladiator?"
+          },
+          "options": {
+            "ru": [
+              "Римская империя",
+              "Османская империя",
+              "Персидская империя",
+              "Византийская империя"
+            ],
+            "uk": [
+              "Римська імперія",
+              "Османська імперія",
+              "Перська імперія",
+              "Візантійська імперія"
+            ],
+            "pl": [
+              "Cesarstwo Rzymskie",
+              "Imperium Osmańskie",
+              "Imperium Perskie",
+              "Cesarstwo Bizantyjskie"
+            ],
+            "en": [
+              "Roman Empire",
+              "Ottoman Empire",
+              "Persian Empire",
+              "Byzantine Empire"
+            ],
+            "de": [
+              "Römisches Reich",
+              "Osmanisches Reich",
+              "Perserreich",
+              "Byzantinisches Reich"
+            ],
+            "fr": [
+              "Empire romain",
+              "Empire ottoman",
+              "Empire perse",
+              "Empire byzantin"
+            ],
+            "es": [
+              "Imperio romano",
+              "Imperio otomano",
+              "Imperio persa",
+              "Imperio bizantino"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "anim_toy_story_1995",
+    "type": "animation",
+    "studios": [
+      "pixar",
+      "disney"
+    ],
+    "genres": [
+      "comedy",
+      "adventure"
+    ],
+    "franchises": [
+      "toy_story"
+    ],
+    "year": 1995,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "История игрушек",
+        "aliases": [],
+        "hints": [
+          "Шериф Вуди и Базз Лайтер",
+          "Ожившие игрушки"
+        ]
+      },
+      "uk": {
+        "title": "Історія іграшок",
+        "aliases": [],
+        "hints": [
+          "Шериф Вуді і Базз"
+        ]
+      },
+      "pl": {
+        "title": "Toy Story",
+        "aliases": [],
+        "hints": [
+          "Szeryf Chudy i Buzz"
+        ]
+      },
+      "en": {
+        "title": "Toy Story",
+        "aliases": [],
+        "hints": [
+          "Woody and Buzz Lightyear"
+        ]
+      },
+      "de": {
+        "title": "Toy Story",
+        "aliases": [],
+        "hints": [
+          "Woody und Buzz"
+        ]
+      },
+      "fr": {
+        "title": "Toy Story",
+        "aliases": [],
+        "hints": [
+          "Woody et Buzz"
+        ]
+      },
+      "es": {
+        "title": "Toy Story",
+        "aliases": [],
+        "hints": [
+          "Woody y Buzz"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Кто из персонажей — космический рейнджер в мультфильме «История игрушек»?",
+            "uk": "Хто з персонажів — космічний рейнджер у мультфільмі «Історія іграшок»?",
+            "pl": "Która postać jest kosmicznym strażnikiem w filmie „Toy Story”?",
+            "en": "Which character is a Space Ranger in Toy Story?",
+            "de": "Welche Figur ist ein Space Ranger in Toy Story?",
+            "fr": "Quel personnage est un Ranger de l'espace dans Toy Story ?",
+            "es": "¿Qué personaje es un guardián espacial en Toy Story?"
+          },
+          "options": {
+            "ru": [
+              "Базз Лайтер",
+              "Шериф Вуди",
+              "Рекс",
+              "Хэмм"
+            ],
+            "uk": [
+              "Базз Лайтер",
+              "Шериф Вуді",
+              "Рекс",
+              "Хемм"
+            ],
+            "pl": [
+              "Buzz Astral",
+              "Szeryf Chudy",
+              "Rex",
+              "Hamm"
+            ],
+            "en": [
+              "Buzz Lightyear",
+              "Sheriff Woody",
+              "Rex",
+              "Hamm"
+            ],
+            "de": [
+              "Buzz Lightyear",
+              "Sheriff Woody",
+              "Rex",
+              "Hamm"
+            ],
+            "fr": [
+              "Buzz l'Éclair",
+              "Sheriff Woody",
+              "Rex",
+              "Bayonne"
+            ],
+            "es": [
+              "Buzz Lightyear",
+              "Sheriff Woody",
+              "Rex",
+              "Jam"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Кем является классический игрушечный друг Энди — Вуди?",
+            "uk": "Ким є класичний іграшковий друг Енді — Вуді?",
+            "pl": "Kim jest klasyczny przyjaciel Andy'ego, zabawka Chudy?",
+            "en": "What kind of toy character is Andy's classic friend Woody?",
+            "de": "Welche Art von Spielzeugfigur ist Andys klassischer Freund Woody?",
+            "fr": "Quel type de jouet est Woody, l'ami d'Andy ?",
+            "es": "¿Qué tipo de juguete es Woody, el amigo clásico de Andy?"
+          },
+          "options": {
+            "ru": [
+              "Кукла-ковбой",
+              "Плюшевый медведь",
+              "Гоночный болид",
+              "Робот-динозавр"
+            ],
+            "uk": [
+              "Лялька-ковбой",
+              "Плюшевий ведмідь",
+              "Перегоновий болід",
+              "Робот-динозавр"
+            ],
+            "pl": [
+              "Lalka kowboj",
+              "Pluszowy miś",
+              "Autko wyścigowe",
+              "Robot dinozaur"
+            ],
+            "en": [
+              "Cowboy doll",
+              "Teddy bear",
+              "Race car",
+              "Robot dinosaur"
+            ],
+            "de": [
+              "Cowboy-Puppe",
+              "Teddybär",
+              "Rennwagen",
+              "Roboter-Dinosaurier"
+            ],
+            "fr": [
+              "Poupée cow-boy",
+              "Ours en peluche",
+              "Voiture de course",
+              "Robot dinosaure"
+            ],
+            "es": [
+              "Muñeco vaquero",
+              "Oso de peluche",
+              "Auto de carreras",
+              "Robot dinosaurio"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "anim_wall_e_2008",
+    "type": "animation",
+    "studios": [
+      "pixar",
+      "disney"
+    ],
+    "genres": [
+      "scifi",
+      "adventure"
+    ],
+    "franchises": [
+      "wall_e"
+    ],
+    "year": 2008,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "ВАЛЛ-И",
+        "aliases": [
+          "Валли"
+        ],
+        "hints": [
+          "Робот-уборщик на Земле",
+          "Росток в ботинке"
+        ]
+      },
+      "uk": {
+        "title": "ВОЛЛ-І",
+        "aliases": [],
+        "hints": [
+          "Робот на Землі"
+        ]
+      },
+      "pl": {
+        "title": "WALL·E",
+        "aliases": [
+          "WALL-E"
+        ],
+        "hints": [
+          "Robot na Ziemi"
+        ]
+      },
+      "en": {
+        "title": "WALL-E",
+        "aliases": [
+          "WALL·E"
+        ],
+        "hints": [
+          "Trash compactor robot",
+          "Plant in a boot"
+        ]
+      },
+      "de": {
+        "title": "WALL·E",
+        "aliases": [],
+        "hints": [
+          "Roboter auf der Erde"
+        ]
+      },
+      "fr": {
+        "title": "WALL-E",
+        "aliases": [],
+        "hints": [
+          "Robot sur Terre"
+        ]
+      },
+      "es": {
+        "title": "WALL·E",
+        "aliases": [],
+        "hints": [
+          "Robot en la Tierra"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какую работу выполняет робот ВАЛЛ-И на опустевшей Земле?",
+            "uk": "Яку роботу виконує робот ВОЛЛ-І на спорожнілій Землі?",
+            "pl": "Jaką pracę wykonuje robot WALL-E na opustoszałej Ziemi?",
+            "en": "What job does robot WALL-E perform on an abandoned Earth?",
+            "de": "Welche Aufgabe erfüllt der Roboter WALL-E auf einer verlassenen Erde?",
+            "fr": "Quel travail effectue le robot WALL-E sur une Terre désertée ?",
+            "es": "¿Qué trabajo realiza el robot WALL-E en una Tierra abandonada?"
+          },
+          "options": {
+            "ru": [
+              "Убирает и прессует мусор",
+              "Строит космические корабли",
+              "Управляет метеостанцией",
+              "Охраняет музей"
+            ],
+            "uk": [
+              "Прибирає та пресує сміття",
+              "Будує космічні кораблі",
+              "Керує метеостанцією",
+              "Охороняє музей"
+            ],
+            "pl": [
+              "Sprząta i zgniata śmieci",
+              "Buduje statki kosmiczne",
+              "Obsługuje stację pogodową",
+              "Pilnuje muzeum"
+            ],
+            "en": [
+              "Compacting and cleaning trash",
+              "Building spaceships",
+              "Running a weather station",
+              "Guarding a museum"
+            ],
+            "de": [
+              "Müll pressen und aufräumen",
+              "Raumschiffe bauen",
+              "Wetterstation leiten",
+              "Museum bewachen"
+            ],
+            "fr": [
+              "Compacter et nettoyer les déchets",
+              "Construire des vaisseaux",
+              "Gérer une station météo",
+              "Garder un musée"
+            ],
+            "es": [
+              "Compactar y limpiar basura",
+              "Construir naves espaciales",
+              "Operar una estación meteorológica",
+              "Vigilar un museo"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как зовут разведывательного робота, прилетевшего на Землю за образцом жизни в «ВАЛЛ-И»?",
+            "uk": "Як звати розвідувального робота, який прилетів на Землю за зразком життя у «ВОЛЛ-І»?",
+            "pl": "Jak nazywa się robot zwiadowczy przylatujący na Ziemię po próbkę życia w „WALL-E”?",
+            "en": "What is the name of the probe robot sent to Earth for signs of life in WALL-E?",
+            "de": "Wie heißt der Sondierungsroboter, der in WALL-E nach Lebenszeichen sucht?",
+            "fr": "Comment s'appelle le robot sonde envoyé sur Terre chercher une trace de vie dans WALL-E ?",
+            "es": "¿Cómo se llama el robot explorador enviado a la Tierra en busca de vida en WALL-E?"
+          },
+          "options": {
+            "ru": [
+              "ЕВА",
+              "МО",
+              "АВТО",
+              "ГЛАДОС"
+            ],
+            "uk": [
+              "ЄВА",
+              "МО",
+              "АВТО",
+              "ҐЛАДОС"
+            ],
+            "pl": [
+              "EVE",
+              "M-O",
+              "AUTO",
+              "GLaDOS"
+            ],
+            "en": [
+              "EVE",
+              "M-O",
+              "AUTO",
+              "GLaDOS"
+            ],
+            "de": [
+              "EVE",
+              "M-O",
+              "AUTO",
+              "GLaDOS"
+            ],
+            "fr": [
+              "ÈVE",
+              "M-O",
+              "AUTO",
+              "GLaDOS"
+            ],
+            "es": [
+              "EVA",
+              "M-O",
+              "AUTO",
+              "GLaDOS"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ser_stranger_things_2016",
+    "type": "series",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "scifi",
+      "horror",
+      "thriller"
+    ],
+    "franchises": [
+      "stranger_things"
+    ],
+    "year": 2016,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Очень странные дела",
+        "aliases": [],
+        "hints": [
+          "Изнанка",
+          "Хокинс"
+        ]
+      },
+      "uk": {
+        "title": "Дивні дива",
+        "aliases": [],
+        "hints": [
+          "Світ навиворіт"
+        ]
+      },
+      "pl": {
+        "title": "Stranger Things",
+        "aliases": [],
+        "hints": [
+          "Druga strona",
+          "Hawkins"
+        ]
+      },
+      "en": {
+        "title": "Stranger Things",
+        "aliases": [],
+        "hints": [
+          "The Upside Down",
+          "Hawkins"
+        ]
+      },
+      "de": {
+        "title": "Stranger Things",
+        "aliases": [],
+        "hints": [
+          "Die Schattenwelt"
+        ]
+      },
+      "fr": {
+        "title": "Stranger Things",
+        "aliases": [],
+        "hints": [
+          "Le Monde à l'envers"
+        ]
+      },
+      "es": {
+        "title": "Stranger Things",
+        "aliases": [],
+        "hints": [
+          "El Otro Lado"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как называется параллельное измерение в сериале «Очень странные дела»?",
+            "uk": "Як називається паралельний вимір у серіалі «Дивні дива»?",
+            "pl": "Jak nazywa się równoległy wymiar w serialu „Stranger Things”?",
+            "en": "What is the parallel dimension called in Stranger Things?",
+            "de": "Wie heißt die parallele Dimension in Stranger Things?",
+            "fr": "Comment s'appelle la dimension parallèle dans Stranger Things ?",
+            "es": "¿Cómo se llama la dimensión paralela en Stranger Things?"
+          },
+          "options": {
+            "ru": [
+              "Изнанка",
+              "Зеркальный мир",
+              "Тёмный лес",
+              "Нулевой сектор"
+            ],
+            "uk": [
+              "Світ навиворіт",
+              "Дзеркальний світ",
+              "Темний ліс",
+              "Нульовий сектор"
+            ],
+            "pl": [
+              "Druga strona",
+              "Lustrzany świat",
+              "Mroczny las",
+              "Sektor zero"
+            ],
+            "en": [
+              "The Upside Down",
+              "Mirror World",
+              "Dark Forest",
+              "Sector Zero"
+            ],
+            "de": [
+              "Die Schattenwelt",
+              "Spiegelwelt",
+              "Dunkler Wald",
+              "Sektor Null"
+            ],
+            "fr": [
+              "Le Monde à l'envers",
+              "Monde miroir",
+              "Forêt sombre",
+              "Secteur zéro"
+            ],
+            "es": [
+              "El Otro Lado",
+              "Mundo espejo",
+              "Bosque oscuro",
+              "Sector cero"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "В каком вымышленном городке происходят события «Очень странных дел»?",
+            "uk": "У якому вигаданому містечку відбуваються події «Дивних див»?",
+            "pl": "W jakim fikcyjnym miasteczku rozgrywają się wydarzenia „Stranger Things”?",
+            "en": "In which fictional town do the events of Stranger Things take place?",
+            "de": "In welcher fiktiven Kleinstadt spielt Stranger Things?",
+            "fr": "Dans quelle ville fictive se déroule Stranger Things ?",
+            "es": "¿En qué pueblo ficticio ocurre Stranger Things?"
+          },
+          "options": {
+            "ru": [
+              "Хокинс",
+              "Ривердейл",
+              "Саннидейл",
+              "Твин Пикс"
+            ],
+            "uk": [
+              "Гокінс",
+              "Рівердейл",
+              "Саннідейл",
+              "Твін Пікс"
+            ],
+            "pl": [
+              "Hawkins",
+              "Riverdale",
+              "Sunnydale",
+              "Twin Peaks"
+            ],
+            "en": [
+              "Hawkins",
+              "Riverdale",
+              "Sunnydale",
+              "Twin Peaks"
+            ],
+            "de": [
+              "Hawkins",
+              "Riverdale",
+              "Sunnydale",
+              "Twin Peaks"
+            ],
+            "fr": [
+              "Hawkins",
+              "Riverdale",
+              "Sunnydale",
+              "Twin Peaks"
+            ],
+            "es": [
+              "Hawkins",
+              "Riverdale",
+              "Sunnydale",
+              "Twin Peaks"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ser_chernobyl_2019",
+    "type": "series",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "drama",
+      "thriller"
+    ],
+    "franchises": [
+      "chernobyl_series"
+    ],
+    "year": 2019,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Чернобыль",
+        "aliases": [],
+        "hints": [
+          "Мини-сериал об аварии на АЭС",
+          "1986 год"
+        ]
+      },
+      "uk": {
+        "title": "Чорнобиль",
+        "aliases": [],
+        "hints": [
+          "Аварія на АЕС"
+        ]
+      },
+      "pl": {
+        "title": "Czarnobyl",
+        "aliases": [],
+        "hints": [
+          "Awaria elektrowni"
+        ]
+      },
+      "en": {
+        "title": "Chernobyl",
+        "aliases": [],
+        "hints": [
+          "1986 nuclear disaster"
+        ]
+      },
+      "de": {
+        "title": "Chernobyl",
+        "aliases": [],
+        "hints": [
+          "Reaktorunfall 1986"
+        ]
+      },
+      "fr": {
+        "title": "Chernobyl",
+        "aliases": [],
+        "hints": [
+          "Catastrophe de 1986"
+        ]
+      },
+      "es": {
+        "title": "Chernóbil",
+        "aliases": [],
+        "hints": [
+          "Accidente nuclear de 1986"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какому событию посвящён мини-сериал «Чернобыль» (2019)?",
+            "uk": "Якій події присвячений мінісеріал «Чорнобиль» (2019)?",
+            "pl": "Jakiemu wydarzeniu poświęcony jest miniserial „Czarnobyl” (2019)?",
+            "en": "What event is the miniseries Chernobyl (2019) about?",
+            "de": "Welchem Ereignis ist die Miniserie Chernobyl (2019) gewidmet?",
+            "fr": "Quel événement raconte la mini-série Chernobyl (2019) ?",
+            "es": "¿Qué acontecimiento retrata la miniserie Chernobyl (2019)?"
+          },
+          "options": {
+            "ru": [
+              "Аварии на Чернобыльской АЭС в 1986 году",
+              "Запуску первого спутника",
+              "Полёт на Луну 1969 года",
+              "Открытию метро в 1935 году"
+            ],
+            "uk": [
+              "Аварії на Чорнобильській АЕС у 1986 році",
+              "Запуску першого супутника",
+              "Польоту на Місяць 1969 року",
+              "Відкриттю метро у 1935 році"
+            ],
+            "pl": [
+              "Awarii elektrowni jądrowej w Czarnobylu w 1986 roku",
+              "Wystrzeleniu pierwszego satelity",
+              "Lotowi na Księżyc w 1969 roku",
+              "Otwarciu metra w 1935 roku"
+            ],
+            "en": [
+              "The 1986 Chernobyl nuclear disaster",
+              "Launch of the first satellite",
+              "The 1969 Moon landing",
+              "Opening of the subway in 1935"
+            ],
+            "de": [
+              "Der Reaktorunfall von Tschernobyl 1986",
+              "Start des ersten Satelliten",
+              "Mondlandung 1969",
+              "U-Bahn-Eröffnung 1935"
+            ],
+            "fr": [
+              "La catastrophe nucléaire de Tchernobyl en 1986",
+              "Lancement du premier satellite",
+              "Premier pas sur la Lune en 1969",
+              "Ouverture du métro en 1935"
+            ],
+            "es": [
+              "El accidente nuclear de Chernóbil en 1986",
+              "Lanzamiento del primer satélite",
+              "Llegada a la Luna en 1969",
+              "Apertura del metro en 1935"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Какой город находился в непосредственной близости от ЧАЭС и был эвакуирован?",
+            "uk": "Яке місто знаходилося поблизу ЧАЕС і було евакуйоване?",
+            "pl": "Jakie miasto znajdowało się w pobliżu elektrowni i zostało ewakuowane?",
+            "en": "Which nearby town was evacuated after the Chernobyl disaster?",
+            "de": "Welche nahegelegene Stadt wurde nach der Katastrophe von Tschernobyl evakuiert?",
+            "fr": "Quelle ville voisine de la centrale a été évacuée après la catastrophe ?",
+            "es": "¿Qué ciudad cercana fue evacuada tras el accidente de Chernóbil?"
+          },
+          "options": {
+            "ru": [
+              "Припять",
+              "Гродно",
+              "Львов",
+              "Одесса"
+            ],
+            "uk": [
+              "Прип'ять",
+              "Гродно",
+              "Львів",
+              "Одеса"
+            ],
+            "pl": [
+              "Prypeć",
+              "Grodno",
+              "Lwów",
+              "Odessa"
+            ],
+            "en": [
+              "Pripyat",
+              "Grodno",
+              "Lviv",
+              "Odesa"
+            ],
+            "de": [
+              "Prypjat",
+              "Hrodna",
+              "Lwiw",
+              "Odessa"
+            ],
+            "fr": [
+              "Pripiat",
+              "Hrodna",
+              "Lviv",
+              "Odessa"
+            ],
+            "es": [
+              "Prípiat",
+              "Grodno",
+              "Leópolis",
+              "Odesa"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_pulp_fiction_1994",
+    "type": "movie",
+    "studios": [
+      "miramax"
+    ],
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "franchises": [
+      "tarantino_universe"
+    ],
+    "year": 1994,
+    "difficulty": 1,
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какой предмет лежит в загадочном сияющем чемоданчике в фильме «Криминальное чтиво»?",
+            "uk": "Який предмет лежить у загадковій сяючій валізці у фільмі «Кримінальне чтиво»?",
+            "pl": "Jaki przedmiot znajduje się w tajemniczej świecącej walizce w filmie „Pulp Fiction”?",
+            "en": "What is inside the mysterious glowing briefcase in Pulp Fiction?",
+            "de": "Was befindet sich im geheimnisvollen leuchtenden Koffer in Pulp Fiction?",
+            "fr": "Que contient la mystérieuse mallette lumineuse dans Pulp Fiction ?",
+            "es": "¿Qué hay dentro del misterioso maletín brillante en Tiempos violentos?"
+          },
+          "options": {
+            "ru": [
+              "Содержимое остаётся в секрете",
+              "Золотые слитки",
+              "Алмазная корона",
+              "Папка с документами"
+            ],
+            "uk": [
+              "Вміст залишається в таємниці",
+              "Золоті злитки",
+              "Діамантова корона",
+              "Тека з документами"
+            ],
+            "pl": [
+              "Zawartość pozostaje tajemnicą",
+              "Sztabki złota",
+              "Diamentowa korona",
+              "Teczka z dokumentami"
+            ],
+            "en": [
+              "Its contents remain a secret",
+              "Gold bars",
+              "Diamond crown",
+              "Folder of documents"
+            ],
+            "de": [
+              "Der Inhalt bleibt ein Geheimnis",
+              "Goldbarren",
+              "Diamantenkrone",
+              "Aktenordner"
+            ],
+            "fr": [
+              "Son contenu reste secret",
+              "Lingots d'or",
+              "Couronne de diamants",
+              "Dossier de documents"
+            ],
+            "es": [
+              "Su contenido sigue siendo un secreto",
+              "Lingotes de oro",
+              "Corona de diamantes",
+              "Carpeta de documentos"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как называется вымышленная сеть бургерных из вселенной Квентина Тарантино?",
+            "uk": "Як називається вигадана мережа бургерних зі всесвіту Квентіна Тарантіно?",
+            "pl": "Jak nazywa się fikcyjna sieć burgerowni z uniwersum Quentina Tarantino?",
+            "en": "What is the fictional burger chain from Quentin Tarantino's universe called?",
+            "de": "Wie heißt die fiktive Burgerkette aus dem Quentin-Tarantino-Universum?",
+            "fr": "Comment s'appelle la chaîne de burgers fictive de l'univers de Quentin Tarantino ?",
+            "es": "¿Cómo se llama la cadena ficticia de hamburgueserías del universo de Quentin Tarantino?"
+          },
+          "options": {
+            "ru": [
+              "Big Kahuna Burger",
+              "Good Burger",
+              "Krusty Burger",
+              "Los Pollos Hermanos"
+            ],
+            "uk": [
+              "Big Kahuna Burger",
+              "Good Burger",
+              "Krusty Burger",
+              "Los Pollos Hermanos"
+            ],
+            "pl": [
+              "Big Kahuna Burger",
+              "Good Burger",
+              "Krusty Burger",
+              "Los Pollos Hermanos"
+            ],
+            "en": [
+              "Big Kahuna Burger",
+              "Good Burger",
+              "Krusty Burger",
+              "Los Pollos Hermanos"
+            ],
+            "de": [
+              "Big Kahuna Burger",
+              "Good Burger",
+              "Krusty Burger",
+              "Los Pollos Hermanos"
+            ],
+            "fr": [
+              "Big Kahuna Burger",
+              "Good Burger",
+              "Krusty Burger",
+              "Los Pollos Hermanos"
+            ],
+            "es": [
+              "Big Kahuna Burger",
+              "Good Burger",
+              "Krusty Burger",
+              "Los Pollos Hermanos"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    },
+    "i18n": {
+      "ru": {
+        "title": "Криминальное чтиво",
+        "aliases": [],
+        "hints": [
+          "Танец Винсента и Мии",
+          "Закусочная Big Kahuna"
+        ]
+      },
+      "uk": {
+        "title": "Кримінальне чтиво",
+        "aliases": [],
+        "hints": [
+          "Танець Вінсента і Мії"
+        ]
+      },
+      "pl": {
+        "title": "Pulp Fiction",
+        "aliases": [],
+        "hints": [
+          "Taniec Vincenta i Mii"
+        ]
+      },
+      "en": {
+        "title": "Pulp Fiction",
+        "aliases": [],
+        "hints": [
+          "Vincent and Mia dance",
+          "Big Kahuna Burger"
+        ]
+      },
+      "de": {
+        "title": "Pulp Fiction",
+        "aliases": [],
+        "hints": [
+          "Tanzszene im Jack Rabbit Slim's"
+        ]
+      },
+      "fr": {
+        "title": "Pulp Fiction",
+        "aliases": [],
+        "hints": [
+          "Danse de Vincent et Mia"
+        ]
+      },
+      "es": {
+        "title": "Pulp Fiction",
+        "aliases": [
+          "Tiempos violentos"
+        ],
+        "hints": [
+          "Baile de Vincent y Mia"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mov_lotr_fellowship_2001",
+    "type": "movie",
+    "studios": [
+      "warner",
+      "newline"
+    ],
+    "genres": [
+      "fantasy",
+      "adventure"
+    ],
+    "franchises": [
+      "middle_earth"
+    ],
+    "year": 2001,
+    "difficulty": 1,
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "В какой горе необходимо уничтожить Единое Кольцо?",
+            "uk": "У якій горі необхідно знищити Єдине Кільце?",
+            "pl": "W jakiej górze należy zniszczyć Jedyny Pierścień?",
+            "en": "In which mountain must the One Ring be destroyed?",
+            "de": "In welchem Berg muss der Eine Ring zerstört werden?",
+            "fr": "Dans quelle montagne l'Anneau unique doit-il être détruit ?",
+            "es": "¿En qué montaña debe destruirse el Anillo Único?"
+          },
+          "options": {
+            "ru": [
+              "Ородруин (Роковая гора)",
+              "Одинокая гора",
+              "Карадрас",
+              "Эребор"
+            ],
+            "uk": [
+              "Ородруїн (Фатальна гора)",
+              "Самотня гора",
+              "Карадрас",
+              "Еребор"
+            ],
+            "pl": [
+              "Góra Przeznaczenia (Orodruina)",
+              "Samotna Góra",
+              "Caradhras",
+              "Erebor"
+            ],
+            "en": [
+              "Mount Doom (Orodruin)",
+              "Lonely Mountain",
+              "Caradhras",
+              "Erebor"
+            ],
+            "de": [
+              "Schicksalsberg (Orodruin)",
+              "Einsamer Berg",
+              "Caradhras",
+              "Erebor"
+            ],
+            "fr": [
+              "Montagne du Destin (Orodruin)",
+              "Montagne Solitaire",
+              "Caradhras",
+              "Erebor"
+            ],
+            "es": [
+              "Monte del Destino (Orodruin)",
+              "Montaña Solitaria",
+              "Caradhras",
+              "Erebor"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как называется мирная родина хоббитов в начале пути?",
+            "uk": "Як називається мирна батьківщина гобітів на початку шляху?",
+            "pl": "Jak nazywa się spokojna ojczyzna hobbitów na początku podróży?",
+            "en": "What is the peaceful homeland of the hobbits called at the start of the journey?",
+            "de": "Wie heißt die friedliche Heimat der Hobbits zu Beginn der Reise?",
+            "fr": "Comment s'appelle la patrie paisible des hobbits au début du voyage ?",
+            "es": "¿Cómo se llama el hogar pacífico de los hobbits al inicio del viaje?"
+          },
+          "options": {
+            "ru": [
+              "Шир",
+              "Ривенделл",
+              "Гондор",
+              "Рохан"
+            ],
+            "uk": [
+              "Шир",
+              "Рівенделл",
+              "Ґондор",
+              "Роган"
+            ],
+            "pl": [
+              "Shire",
+              "Rivendell",
+              "Gondor",
+              "Rohan"
+            ],
+            "en": [
+              "The Shire",
+              "Rivendell",
+              "Gondor",
+              "Rohan"
+            ],
+            "de": [
+              "Das Auenland",
+              "Bruchtal",
+              "Gondor",
+              "Rohan"
+            ],
+            "fr": [
+              "La Comté",
+              "Fondcombe",
+              "Gondor",
+              "Rohan"
+            ],
+            "es": [
+              "La Comarca",
+              "Rivendel",
+              "Gondor",
+              "Rohan"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    },
+    "i18n": {
+      "ru": {
+        "title": "Властелин колец: Братство Кольца",
+        "aliases": [
+          "Братство Кольца",
+          "ВК"
+        ],
+        "hints": [
+          "Хоббиты и Гендальф",
+          "Единое Кольцо"
+        ]
+      },
+      "uk": {
+        "title": "Володар перснів: Братство персня",
+        "aliases": [],
+        "hints": [
+          "Гобіти і Ґендальф"
+        ]
+      },
+      "pl": {
+        "title": "Władca Pierścieni: Drużyna Pierścienia",
+        "aliases": [],
+        "hints": [
+          "Hobbici i Gandalf"
+        ]
+      },
+      "en": {
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "aliases": [
+          "LOTR"
+        ],
+        "hints": [
+          "Hobbits and Gandalf",
+          "The One Ring"
+        ]
+      },
+      "de": {
+        "title": "Der Herr der Ringe: Die Gefährten",
+        "aliases": [],
+        "hints": [
+          "Hobbits und Gandalf"
+        ]
+      },
+      "fr": {
+        "title": "Le Seigneur des anneaux : La Communauté de l'anneau",
+        "aliases": [],
+        "hints": [
+          "Hobbits et Gandalf"
+        ]
+      },
+      "es": {
+        "title": "El Señor de los Anillos: La Comunidad del Anillo",
+        "aliases": [],
+        "hints": [
+          "Hobbits y Gandalf"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mov_harry_potter_1_2001",
+    "type": "movie",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "fantasy",
+      "adventure"
+    ],
+    "franchises": [
+      "wizarding_world"
+    ],
+    "year": 2001,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Гарри Поттер и философский камень",
+        "aliases": [
+          "Гарри Поттер 1"
+        ],
+        "hints": [
+          "Школа волшебства Хогвартс",
+          "Платформа 9¾"
+        ]
+      },
+      "uk": {
+        "title": "Гаррі Поттер і філософський камінь",
+        "aliases": [],
+        "hints": [
+          "Школа магії Гоґвортс"
+        ]
+      },
+      "pl": {
+        "title": "Harry Potter i Kamień Filozoficzny",
+        "aliases": [],
+        "hints": [
+          "Szkoła magii Hogwart"
+        ]
+      },
+      "en": {
+        "title": "Harry Potter and the Philosopher's Stone",
+        "aliases": [
+          "Harry Potter and the Sorcerer's Stone"
+        ],
+        "hints": [
+          "Hogwarts",
+          "Platform 9¾"
+        ]
+      },
+      "de": {
+        "title": "Harry Potter und der Stein der Weisen",
+        "aliases": [],
+        "hints": [
+          "Hogwarts",
+          "Gleis 9¾"
+        ]
+      },
+      "fr": {
+        "title": "Harry Potter à l'école des sorciers",
+        "aliases": [],
+        "hints": [
+          "Poudlard",
+          "Voie 9¾"
+        ]
+      },
+      "es": {
+        "title": "Harry Potter y la piedra filosofal",
+        "aliases": [],
+        "hints": [
+          "Hogwarts",
+          "Andén 9¾"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какой платформой отправляется Хогвартс-экспресс в фильме «Гарри Поттер и философский камень»?",
+            "uk": "З якої платформи вирушає Гоґвортс-експрес у фільмі «Гаррі Поттер і філософський камінь»?",
+            "pl": "Z jakiego peronu odjeżdża Hogwart Express w filmie „Harry Potter i Kamień Filozoficzny”?",
+            "en": "Which platform does the Hogwarts Express depart from in Harry Potter and the Philosopher's Stone?",
+            "de": "Von welchem Gleis fährt der Hogwarts-Express in Harry Potter und der Stein der Weisen ab?",
+            "fr": "De quel quai part le Poudlard Express dans Harry Potter à l'école des sorciers ?",
+            "es": "¿De qué andén sale el Expreso de Hogwarts en Harry Potter y la piedra filosofal?"
+          },
+          "options": {
+            "ru": [
+              "Платформа 9¾",
+              "Платформа 7½",
+              "Платформа 10¼",
+              "Платформа 5¾"
+            ],
+            "uk": [
+              "Платформа 9¾",
+              "Платформа 7½",
+              "Платформа 10¼",
+              "Платформа 5¾"
+            ],
+            "pl": [
+              "Peron 9¾",
+              "Peron 7½",
+              "Peron 10¼",
+              "Peron 5¾"
+            ],
+            "en": [
+              "Platform 9¾",
+              "Platform 7½",
+              "Platform 10¼",
+              "Platform 5¾"
+            ],
+            "de": [
+              "Gleis 9¾",
+              "Gleis 7½",
+              "Gleis 10¼",
+              "Gleis 5¾"
+            ],
+            "fr": [
+              "Voie 9¾",
+              "Voie 7½",
+              "Voie 10¼",
+              "Voie 5¾"
+            ],
+            "es": [
+              "Andén 9¾",
+              "Andén 7½",
+              "Andén 10¼",
+              "Andén 5¾"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Как называется магическая игра на мётлах в мире Гарри Поттера?",
+            "uk": "Як називається магічна гра на мітлах у світі Гаррі Поттера?",
+            "pl": "Jak nazywa się magiczna gra na miotłach w świecie Harry'ego Pottera?",
+            "en": "What is the magical broomstick sport in the Harry Potter world called?",
+            "de": "Wie heißt die magische Besensportart in der Welt von Harry Potter?",
+            "fr": "Comment s'appelle le sport magique sur balais dans l'univers d'Harry Potter ?",
+            "es": "¿Cómo se llama el deporte mágico en escobas del mundo de Harry Potter?"
+          },
+          "options": {
+            "ru": [
+              "Квиддич",
+              "Магглбол",
+              "Гонки на метлах",
+              "Турнир Трёх Волшебников"
+            ],
+            "uk": [
+              "Квідич",
+              "Маґлбол",
+              "Перегони на мітлах",
+              "Турнір Трьох Чарівників"
+            ],
+            "pl": [
+              "Quidditch",
+              "Mugolball",
+              "Wyścigi na miotłach",
+              "Turniej Trójmagiczny"
+            ],
+            "en": [
+              "Quidditch",
+              "Muggleball",
+              "Broom racing",
+              "Triwizard Tournament"
+            ],
+            "de": [
+              "Quidditch",
+              "Muggelball",
+              "Besenrennen",
+              "Trimagisches Turnier"
+            ],
+            "fr": [
+              "Quidditch",
+              "Moldu-ball",
+              "Course de balais",
+              "Tournoi des Trois Sorciers"
+            ],
+            "es": [
+              "Quidditch",
+              "Muggleball",
+              "Carreras de escobas",
+              "Torneo de los Tres Magos"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_parasite_2019",
+    "type": "movie",
+    "studios": [
+      "cj_entertainment"
+    ],
+    "genres": [
+      "thriller",
+      "drama",
+      "comedy"
+    ],
+    "franchises": [
+      "parasite_film"
+    ],
+    "year": 2019,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Паразиты",
+        "aliases": [],
+        "hints": [
+          "Семейство Пак и Ким",
+          "Полуподвальная квартира"
+        ]
+      },
+      "uk": {
+        "title": "Паразити",
+        "aliases": [],
+        "hints": [
+          "Родини Пак і Кім"
+        ]
+      },
+      "pl": {
+        "title": "Parasite",
+        "aliases": [
+          "Pasożyty"
+        ],
+        "hints": [
+          "Rodziny Park i Kim"
+        ]
+      },
+      "en": {
+        "title": "Parasite",
+        "aliases": [],
+        "hints": [
+          "Park and Kim families",
+          "Semi-basement apartment"
+        ]
+      },
+      "de": {
+        "title": "Parasite",
+        "aliases": [],
+        "hints": [
+          "Familien Park und Kim"
+        ]
+      },
+      "fr": {
+        "title": "Parasite",
+        "aliases": [],
+        "hints": [
+          "Familles Park et Kim"
+        ]
+      },
+      "es": {
+        "title": "Parásitos",
+        "aliases": [],
+        "hints": [
+          "Familias Park y Kim"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "В каком районе или городе разворачивается история фильма «Паразиты»?",
+            "uk": "У якому місті чи країні розгортається історія фільму «Паразити»?",
+            "pl": "W jakim kraju rozgrywa się akcja filmu „Parasite”?",
+            "en": "In which country does the story of Parasite take place?",
+            "de": "In welchem Land spielt die Handlung des Films Parasite?",
+            "fr": "Dans quel pays se déroule l'histoire du film Parasite ?",
+            "es": "¿En qué país transcurre la historia de la película Parásitos?"
+          },
+          "options": {
+            "ru": [
+              "Южная Корея",
+              "Япония",
+              "Таиланд",
+              "Вьетнам"
+            ],
+            "uk": [
+              "Південна Корея",
+              "Японія",
+              "Таїланд",
+              "В'єтнам"
+            ],
+            "pl": [
+              "Korea Południowa",
+              "Japonia",
+              "Tajlandia",
+              "Wietnam"
+            ],
+            "en": [
+              "South Korea",
+              "Japan",
+              "Thailand",
+              "Vietnam"
+            ],
+            "de": [
+              "Südkorea",
+              "Japan",
+              "Thailand",
+              "Vietnam"
+            ],
+            "fr": [
+              "Corée du Sud",
+              "Japon",
+              "Thaïlande",
+              "Vietnam"
+            ],
+            "es": [
+              "Corea del Sur",
+              "Japón",
+              "Tailandia",
+              "Vietnam"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Какой предмет приносит в дом семьи Ким друг семьи в начале фильма «Паразиты»?",
+            "uk": "Який предмет приносить у дім родини Кім друг сім'ї на початку фільму «Паразити»?",
+            "pl": "Jaki przedmiot przynosi do domu rodziny Kim znajomy na początku filmu „Parasite”?",
+            "en": "What object does a family friend bring to the Kim family in Parasite?",
+            "de": "Welchen Gegenstand bringt ein Freund der Familie Kim in Parasite mit?",
+            "fr": "Quel objet un ami apporte-t-il à la famille Kim dans Parasite ?",
+            "es": "¿Qué objeto lleva un amigo a la familia Kim en Parásitos?"
+          },
+          "options": {
+            "ru": [
+              "Ландшафтный камень-сувенир",
+              "Золотой кубок",
+              "Старинный компас",
+              "Картину маслом"
+            ],
+            "uk": [
+              "Ландшафтний камінь-сувенір",
+              "Золотий кубок",
+              "Старовинний компас",
+              "Картину олією"
+            ],
+            "pl": [
+              "Ozdobny kamień",
+              "Złoty puchar",
+              "Stary kompas",
+              "Obraz olejny"
+            ],
+            "en": [
+              "Decorative scholar's rock",
+              "Golden trophy",
+              "Antique compass",
+              "Oil painting"
+            ],
+            "de": [
+              "Dekorativer Gelehrtenstein",
+              "Goldpokal",
+              "Antiker Kompass",
+              "Ölgemälde"
+            ],
+            "fr": [
+              "Pierre ornementale",
+              "Trophée en or",
+              "Boussole ancienne",
+              "Peinture à l'huile"
+            ],
+            "es": [
+              "Piedra ornamental",
+              "Trofeo dorado",
+              "Brújula antigua",
+              "Pintura al óleo"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_dune_2021",
+    "type": "movie",
+    "studios": [
+      "warner",
+      "legendary"
+    ],
+    "genres": [
+      "scifi",
+      "adventure"
+    ],
+    "franchises": [
+      "dune_saga"
+    ],
+    "year": 2021,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Дюна",
+        "aliases": [],
+        "hints": [
+          "Пустынная планета Арракис",
+          "Песчаные черви и пряность"
+        ]
+      },
+      "uk": {
+        "title": "Дюна",
+        "aliases": [],
+        "hints": [
+          "Планета Арракіс",
+          "Прянощі"
+        ]
+      },
+      "pl": {
+        "title": "Diuna",
+        "aliases": [],
+        "hints": [
+          "Planeta Arrakis",
+          "Przyprawa"
+        ]
+      },
+      "en": {
+        "title": "Dune",
+        "aliases": [],
+        "hints": [
+          "Desert planet Arrakis",
+          "Spice and sandworms"
+        ]
+      },
+      "de": {
+        "title": "Dune",
+        "aliases": [],
+        "hints": [
+          "Wüstenplanet Arrakis",
+          "Gewürz"
+        ]
+      },
+      "fr": {
+        "title": "Dune",
+        "aliases": [],
+        "hints": [
+          "Planète désertique Arrakis",
+          "Épice"
+        ]
+      },
+      "es": {
+        "title": "Duna",
+        "aliases": [],
+        "hints": [
+          "Planeta desértico Arrakis",
+          "Especia"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как называется пустынная планета, за контроль над которой идёт борьба в «Дюне»?",
+            "uk": "Як називається пустельна планета, за контроль над якою точиться боротьба в «Дюні»?",
+            "pl": "Jak nazywa się pustynna planeta, o którą toczy się walka w „Diunie”?",
+            "en": "What is the desert planet fought over in Dune called?",
+            "de": "Wie heißt der Wüstenplanet, um den in Dune gekämpft wird?",
+            "fr": "Comment s'appelle la planète désertique au cœur de Dune ?",
+            "es": "¿Cómo se llama el planeta desértico por el que se lucha en Dune?"
+          },
+          "options": {
+            "ru": [
+              "Арракис",
+              "Калдан",
+              "Гьеди Прайм",
+              "Татуин"
+            ],
+            "uk": [
+              "Арракіс",
+              "Калдан",
+              "Ґ'єді Прайм",
+              "Татуїн"
+            ],
+            "pl": [
+              "Arrakis",
+              "Caladan",
+              "Giedi Prime",
+              "Tatooine"
+            ],
+            "en": [
+              "Arrakis",
+              "Caladan",
+              "Giedi Prime",
+              "Tatooine"
+            ],
+            "de": [
+              "Arrakis",
+              "Caladan",
+              "Giedi Prime",
+              "Tatooine"
+            ],
+            "fr": [
+              "Arrakis",
+              "Caladan",
+              "Giedi Prime",
+              "Tatooine"
+            ],
+            "es": [
+              "Arrakis",
+              "Caladan",
+              "Giedi Prime",
+              "Tatooine"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Какое ценное вещество добывают на планете Арракис?",
+            "uk": "Яку цінну речовину видобувають на планеті Арракіс?",
+            "pl": "Jaka cenna substancja jest wydobywana na planecie Arrakis?",
+            "en": "What valuable substance is harvested on Arrakis?",
+            "de": "Welche wertvolle Substanz wird auf Arrakis gewonnen?",
+            "fr": "Quelle substance précieuse est récoltée sur Arrakis ?",
+            "es": "¿Qué sustancia valiosa se extrae en Arrakis?"
+          },
+          "options": {
+            "ru": [
+              "Пряность (меланж)",
+              "Кристаллы кайбер",
+              "Жидкий металл",
+              "Тёмная материя"
+            ],
+            "uk": [
+              "Прянощі (меланж)",
+              "Кристали кайбер",
+              "Рідкий метал",
+              "Темна матерія"
+            ],
+            "pl": [
+              "Przyprawa (melanż)",
+              "Kryształy kyber",
+              "Płynny metal",
+              "Ciemna materia"
+            ],
+            "en": [
+              "Spice (melange)",
+              "Kyber crystals",
+              "Liquid metal",
+              "Dark matter"
+            ],
+            "de": [
+              "Gewürz (Melange)",
+              "Kyberkristalle",
+              "Flüssigmetall",
+              "Dunkle Materie"
+            ],
+            "fr": [
+              "Épice (mélange)",
+              "Cristaux kyber",
+              "Métal liquide",
+              "Matière noire"
+            ],
+            "es": [
+              "Especia (melange)",
+              "Cristales kyber",
+              "Metal líquido",
+              "Materia oscura"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "mov_mad_max_fury_road_2015",
+    "type": "movie",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "adventure",
+      "scifi",
+      "thriller"
+    ],
+    "franchises": [
+      "mad_max"
+    ],
+    "year": 2015,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Безумный Макс: Дорога ярости",
+        "aliases": [
+          "Дорога ярости"
+        ],
+        "hints": [
+          "Пустошь и боевые фуры",
+          "Фуриоса и Макс"
+        ]
+      },
+      "uk": {
+        "title": "Шалений Макс: Дорога гніву",
+        "aliases": [],
+        "hints": [
+          "Пустка і Фуріоса"
+        ]
+      },
+      "pl": {
+        "title": "Mad Max: Na drodze gniewu",
+        "aliases": [],
+        "hints": [
+          "Pustkowie i Furiosa"
+        ]
+      },
+      "en": {
+        "title": "Mad Max: Fury Road",
+        "aliases": [],
+        "hints": [
+          "Wasteland war rigs",
+          "Furiosa and Max"
+        ]
+      },
+      "de": {
+        "title": "Mad Max: Fury Road",
+        "aliases": [],
+        "hints": [
+          "Wüste und Furiosa"
+        ]
+      },
+      "fr": {
+        "title": "Mad Max : Fury Road",
+        "aliases": [],
+        "hints": [
+          "Désert et Furiosa"
+        ]
+      },
+      "es": {
+        "title": "Mad Max: Furia en el camino",
+        "aliases": [],
+        "hints": [
+          "Desierto y Furiosa"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как зовут военачальницу, которая везёт жён Несмертного Джо через Пустошь в «Дороге ярости»?",
+            "uk": "Як звати воєначальницю, яка везе дружин Безсмертного Джо через Пустку в «Дорозі гніву»?",
+            "pl": "Jak ma na imię dowódczyni przewożąca żony Wiecznego Joe przez Pustkowie w „Na drodze gniewu”?",
+            "en": "What is the name of the commander transporting Immortan Joe's wives in Fury Road?",
+            "de": "Wie heißt die Kommandantin, die in Fury Road die Frauen von Immortan Joe fährt?",
+            "fr": "Comment s'appelle la commandante qui transporte les épouses d'Immortan Joe dans Fury Road ?",
+            "es": "¿Cómo se llama la comandante que transporta a las esposas de Immortan Joe en Furia en el camino?"
+          },
+          "options": {
+            "ru": [
+              "Император Фуриоса",
+              "Валькирия",
+              "Аврора",
+              "Сирена"
+            ],
+            "uk": [
+              "Імператор Фуріоса",
+              "Валькірія",
+              "Аврора",
+              "Сирена"
+            ],
+            "pl": [
+              "Imperatorka Furiosa",
+              "Walkiria",
+              "Aurora",
+              "Syrena"
+            ],
+            "en": [
+              "Imperator Furiosa",
+              "Valkyrie",
+              "Aurora",
+              "Siren"
+            ],
+            "de": [
+              "Imperator Furiosa",
+              "Walküre",
+              "Aurora",
+              "Sirene"
+            ],
+            "fr": [
+              "Furiosa",
+              "Walkyrie",
+              "Aurore",
+              "Sirène"
+            ],
+            "es": [
+              "Imperator Furiosa",
+              "Valquiria",
+              "Aurora",
+              "Sirena"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Какой музыкальный инструмент играет на переднем плане машины во время погонь в «Дороге ярости»?",
+            "uk": "Який музичний інструмент грає на передньому плані машини під час погонь у «Дорозі гніву»?",
+            "pl": "Jaki instrument gra na przodzie pojazdu podczas pościgów w „Na drodze gniewu”?",
+            "en": "What instrument is played on the front of a vehicle during chases in Fury Road?",
+            "de": "Welches Instrument wird bei Verfolgungsjagden in Fury Road auf einem Fahrzeug gespielt?",
+            "fr": "Quel instrument est joué à l'avant d'un véhicule pendant les poursuites dans Fury Road ?",
+            "es": "¿Qué instrumento se toca en la parte delantera de un vehículo durante las persecuciones en Furia en el camino?"
+          },
+          "options": {
+            "ru": [
+              "Огнемётная электрогитара",
+              "Саксофон",
+              "Виолончель",
+              "Аккордеон"
+            ],
+            "uk": [
+              "Вогнеметна електрогітара",
+              "Саксофон",
+              "Віолончель",
+              "Акордеон"
+            ],
+            "pl": [
+              "Gitara elektryczna z miotaczem ognia",
+              "Saksofon",
+              "Wiolonczela",
+              "Akordeon"
+            ],
+            "en": [
+              "Flame-throwing electric guitar",
+              "Saxophone",
+              "Cello",
+              "Accordion"
+            ],
+            "de": [
+              "Flammenwerfer-E-Gitarre",
+              "Saxophon",
+              "Cello",
+              "Akkordeon"
+            ],
+            "fr": [
+              "Guitare électrique lance-flammes",
+              "Saxophone",
+              "Violoncelle",
+              "Accordéon"
+            ],
+            "es": [
+              "Guitarra eléctrica lanzallamas",
+              "Saxofón",
+              "Violonchelo",
+              "Acordeón"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "anim_coco_2017",
+    "type": "animation",
+    "studios": [
+      "pixar",
+      "disney"
+    ],
+    "genres": [
+      "fantasy",
+      "adventure",
+      "comedy"
+    ],
+    "franchises": [
+      "coco_film"
+    ],
+    "year": 2017,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Тайна Коко",
+        "aliases": [
+          "Коко"
+        ],
+        "hints": [
+          "День мёртвых в Мексике",
+          "Гитара и мир предков"
+        ]
+      },
+      "uk": {
+        "title": "Таємниця Коко",
+        "aliases": [],
+        "hints": [
+          "День мертвих",
+          "Гітара"
+        ]
+      },
+      "pl": {
+        "title": "Coco",
+        "aliases": [],
+        "hints": [
+          "Dzień Zmarłych",
+          "Gitara"
+        ]
+      },
+      "en": {
+        "title": "Coco",
+        "aliases": [],
+        "hints": [
+          "Day of the Dead",
+          "Guitar and Land of the Dead"
+        ]
+      },
+      "de": {
+        "title": "Coco",
+        "aliases": [],
+        "hints": [
+          "Tag der Toten",
+          "Gitarre"
+        ]
+      },
+      "fr": {
+        "title": "Coco",
+        "aliases": [],
+        "hints": [
+          "Jour des Morts",
+          "Guitare"
+        ]
+      },
+      "es": {
+        "title": "Coco",
+        "aliases": [],
+        "hints": [
+          "Día de Muertos",
+          "Guitarra"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Какой праздник лежит в основе сюжета мультфильма «Тайна Коко»?",
+            "uk": "Яке свято лежить в основі сюжету мультфільму «Таємниця Коко»?",
+            "pl": "Jakie święto jest podstawą fabuły filmu animowanego „Coco”?",
+            "en": "Which holiday is central to the story of Coco?",
+            "de": "Welcher Feiertag steht im Mittelpunkt der Geschichte von Coco?",
+            "fr": "Quelle fête est au cœur de l'histoire de Coco ?",
+            "es": "¿Qué festividad es central en la historia de Coco?"
+          },
+          "options": {
+            "ru": [
+              "День мёртвых",
+              "День благодарения",
+              "Карнавал урожая",
+              "Ночь фонарей"
+            ],
+            "uk": [
+              "День мертвих",
+              "День подяки",
+              "Карнавал врожаю",
+              "Ніч ліхтарів"
+            ],
+            "pl": [
+              "Dzień Zmarłych",
+              "Święto Dziękczynienia",
+              "Karnawał żniw",
+              "Noc lampionów"
+            ],
+            "en": [
+              "Day of the Dead",
+              "Thanksgiving",
+              "Harvest Carnival",
+              "Lantern Night"
+            ],
+            "de": [
+              "Tag der Toten",
+              "Erntedankfest",
+              "Erntekarneval",
+              "Laternenfest"
+            ],
+            "fr": [
+              "Jour des Morts",
+              "Thanksgiving",
+              "Carnaval des récoltes",
+              "Nuit des lanternes"
+            ],
+            "es": [
+              "Día de Muertos",
+              "Acción de gracias",
+              "Carnaval de la cosecha",
+              "Noche de linternas"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "О чём мечтает главный герой мультфильма «Тайна Коко» Мигель?",
+            "uk": "Про що мріє головний герой мультфільму «Таємниця Коко» Мігель?",
+            "pl": "O czym marzy główny bohater filmu „Coco”, Miguel?",
+            "en": "What does Miguel dream of becoming in Coco?",
+            "de": "Wovon träumt Miguel in Coco?",
+            "fr": "De quoi rêve Miguel dans Coco ?",
+            "es": "¿Con qué sueña Miguel en Coco?"
+          },
+          "options": {
+            "ru": [
+              "Стать музыкантом",
+              "Стать шеф-поваром",
+              "Стать гонщиком",
+              "Стать архитектором"
+            ],
+            "uk": [
+              "Стати музикантом",
+              "Стати шеф-кухарем",
+              "Стати гонщиком",
+              "Стати архітектором"
+            ],
+            "pl": [
+              "Zostać muzykiem",
+              "Zostać szefem kuchni",
+              "Zostać kierowcą",
+              "Zostać architektem"
+            ],
+            "en": [
+              "Becoming a musician",
+              "Becoming a chef",
+              "Becoming a racer",
+              "Becoming an architect"
+            ],
+            "de": [
+              "Musiker werden",
+              "Koch werden",
+              "Rennfahrer werden",
+              "Architekt werden"
+            ],
+            "fr": [
+              "Devenir musicien",
+              "Devenir chef cuisinier",
+              "Devenir pilote",
+              "Devenir architecte"
+            ],
+            "es": [
+              "Ser músico",
+              "Ser chef",
+              "Ser piloto",
+              "Ser arquitecto"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "anim_spider_verse_2018",
+    "type": "animation",
+    "studios": [
+      "sony",
+      "marvel"
+    ],
+    "genres": [
+      "adventure",
+      "scifi",
+      "comedy"
+    ],
+    "franchises": [
+      "spider_verse"
+    ],
+    "year": 2018,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Человек-паук: Через вселенные",
+        "aliases": [
+          "Через вселенные"
+        ],
+        "hints": [
+          "Майлз Моралес",
+          "Комикс-стиль и мультивселенная"
+        ]
+      },
+      "uk": {
+        "title": "Людина-павук: Навколо всесвіту",
+        "aliases": [],
+        "hints": [
+          "Майлз Моралес",
+          "Мультивсесвіт"
+        ]
+      },
+      "pl": {
+        "title": "Spider-Man Uniwersum",
+        "aliases": [],
+        "hints": [
+          "Miles Morales",
+          "Multiwersum"
+        ]
+      },
+      "en": {
+        "title": "Spider-Man: Into the Spider-Verse",
+        "aliases": [
+          "Into the Spider-Verse"
+        ],
+        "hints": [
+          "Miles Morales",
+          "Comic book multiverse"
+        ]
+      },
+      "de": {
+        "title": "Spider-Man: A New Universe",
+        "aliases": [],
+        "hints": [
+          "Miles Morales",
+          "Multiversum"
+        ]
+      },
+      "fr": {
+        "title": "Spider-Man : New Generation",
+        "aliases": [],
+        "hints": [
+          "Miles Morales",
+          "Multivers"
+        ]
+      },
+      "es": {
+        "title": "Spider-Man: Un nuevo universo",
+        "aliases": [],
+        "hints": [
+          "Miles Morales",
+          "Multiverso"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как зовут главного героя мультфильма «Человек-паук: Через вселенные»?",
+            "uk": "Як звати головного героя мультфільму «Людина-павук: Навколо всесвіту»?",
+            "pl": "Jak nazywa się główny bohater filmu „Spider-Man Uniwersum”?",
+            "en": "Who is the main protagonist of Spider-Man: Into the Spider-Verse?",
+            "de": "Wie heißt der Hauptprotagonist von Spider-Man: A New Universe?",
+            "fr": "Quel est le personnage principal de Spider-Man : New Generation ?",
+            "es": "¿Quién es el protagonista de Spider-Man: Un nuevo universo?"
+          },
+          "options": {
+            "ru": [
+              "Майлз Моралес",
+              "Гарри Озборн",
+              "Эдди Брок",
+              "Флэш Томпсон"
+            ],
+            "uk": [
+              "Майлз Моралес",
+              "Гаррі Озборн",
+              "Едді Брок",
+              "Флеш Томпсон"
+            ],
+            "pl": [
+              "Miles Morales",
+              "Harry Osborn",
+              "Eddie Brock",
+              "Flash Thompson"
+            ],
+            "en": [
+              "Miles Morales",
+              "Harry Osborn",
+              "Eddie Brock",
+              "Flash Thompson"
+            ],
+            "de": [
+              "Miles Morales",
+              "Harry Osborn",
+              "Eddie Brock",
+              "Flash Thompson"
+            ],
+            "fr": [
+              "Miles Morales",
+              "Harry Osborn",
+              "Eddie Brock",
+              "Flash Thompson"
+            ],
+            "es": [
+              "Miles Morales",
+              "Harry Osborn",
+              "Eddie Brock",
+              "Flash Thompson"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Какой визуальный стиль отличает мультфильм «Человек-паук: Через вселенные»?",
+            "uk": "Який візуальний стиль вирізняє мультфільм «Людина-павук: Навколо всесвіту»?",
+            "pl": "Jaki styl wizualny wyróżnia film „Spider-Man Uniwersum”?",
+            "en": "What visual style distinguishes Spider-Man: Into the Spider-Verse?",
+            "de": "Welcher visuelle Stil zeichnet Spider-Man: A New Universe aus?",
+            "fr": "Quel style visuel distingue Spider-Man : New Generation ?",
+            "es": "¿Qué estilo visual distingue a Spider-Man: Un nuevo universo?"
+          },
+          "options": {
+            "ru": [
+              "Стилизация под печатный комикс",
+              "Классическая акварель",
+              "Пластилиновая анимация",
+              "Чёрно-белое немое кино"
+            ],
+            "uk": [
+              "Стилізація під друкований комікс",
+              "Класична акварель",
+              "Пластилінова анімація",
+              "Чорно-біле німе кіно"
+            ],
+            "pl": [
+              "Stylizacja na drukowany komiks",
+              "Klasyczna akwarela",
+              "Animacja plastelinowa",
+              "Czarno-białe kino nieme"
+            ],
+            "en": [
+              "Printed comic book styling",
+              "Classic watercolor",
+              "Claymation",
+              "Black-and-white silent film"
+            ],
+            "de": [
+              "Gedruckter Comic-Stil",
+              "Klassisches Aquarell",
+              "Knetanimation",
+              "Schwarz-Weiß-Stummfilm"
+            ],
+            "fr": [
+              "Style bande dessinée imprimée",
+              "Aquarelle classique",
+              "Pâte à modeler",
+              "Cinéma muet en noir et blanc"
+            ],
+            "es": [
+              "Estilo de cómic impreso",
+              "Acuarela clásica",
+              "Animación en plastilina",
+              "Cine mudo en blanco y negro"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ser_breaking_bad_2008",
+    "type": "series",
+    "studios": [
+      "sony"
+    ],
+    "genres": [
+      "crime",
+      "drama",
+      "thriller"
+    ],
+    "franchises": [
+      "breaking_bad_universe"
+    ],
+    "year": 2008,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Во все тяжкие",
+        "aliases": [
+          "Брейкинг Бэд"
+        ],
+        "hints": [
+          "Альбукерке и автодом",
+          "Уолтер Уайт и Джесси Пинкман"
+        ]
+      },
+      "uk": {
+        "title": "Пуститися берега",
+        "aliases": [],
+        "hints": [
+          "Волтер Вайт і Джессі"
+        ]
+      },
+      "pl": {
+        "title": "Breaking Bad",
+        "aliases": [],
+        "hints": [
+          "Walter White i Jesse"
+        ]
+      },
+      "en": {
+        "title": "Breaking Bad",
+        "aliases": [],
+        "hints": [
+          "Albuquerque RV",
+          "Walter White and Jesse Pinkman"
+        ]
+      },
+      "de": {
+        "title": "Breaking Bad",
+        "aliases": [],
+        "hints": [
+          "Walter White und Jesse"
+        ]
+      },
+      "fr": {
+        "title": "Breaking Bad",
+        "aliases": [],
+        "hints": [
+          "Walter White et Jesse"
+        ]
+      },
+      "es": {
+        "title": "Breaking Bad",
+        "aliases": [],
+        "hints": [
+          "Walter White y Jesse"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "В каком городе происходит действие сериала «Во все тяжкие»?",
+            "uk": "У якому місті відбуваються події серіалу «Пуститися берега»?",
+            "pl": "W jakim mieście rozgrywa się akcja serialu „Breaking Bad”?",
+            "en": "In which city does Breaking Bad take place?",
+            "de": "In welcher Stadt spielt Breaking Bad?",
+            "fr": "Dans quelle ville se déroule Breaking Bad ?",
+            "es": "¿En qué ciudad se desarrolla Breaking Bad?"
+          },
+          "options": {
+            "ru": [
+              "Альбукерке",
+              "Чикаго",
+              "Бостон",
+              "Сиэтл"
+            ],
+            "uk": [
+              "Альбукерке",
+              "Чикаго",
+              "Бостон",
+              "Сіетл"
+            ],
+            "pl": [
+              "Albuquerque",
+              "Chicago",
+              "Boston",
+              "Seattle"
+            ],
+            "en": [
+              "Albuquerque",
+              "Chicago",
+              "Boston",
+              "Seattle"
+            ],
+            "de": [
+              "Albuquerque",
+              "Chicago",
+              "Boston",
+              "Seattle"
+            ],
+            "fr": [
+              "Albuquerque",
+              "Chicago",
+              "Boston",
+              "Seattle"
+            ],
+            "es": [
+              "Albuquerque",
+              "Chicago",
+              "Boston",
+              "Seattle"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Кем работал Уолтер Уайт до начала событий сериала «Во все тяжкие»?",
+            "uk": "Ким працював Волтер Вайт до початку подій серіалу «Пуститися берега»?",
+            "pl": "Kim był Walter White przed wydarzeniami z serialu „Breaking Bad”?",
+            "en": "What was Walter White's profession before the events of Breaking Bad?",
+            "de": "Welchen Beruf hatte Walter White vor den Ereignissen von Breaking Bad?",
+            "fr": "Quel métier exerçait Walter White avant les événements de Breaking Bad ?",
+            "es": "¿Cuál era la profesión de Walter White antes de los hechos de Breaking Bad?"
+          },
+          "options": {
+            "ru": [
+              "Учителем химии",
+              "Адвокатом",
+              "Пилотом",
+              "Архитектором"
+            ],
+            "uk": [
+              "Вчителем хімії",
+              "Адвокатом",
+              "Пілотом",
+              "Архітектором"
+            ],
+            "pl": [
+              "Nauczycielem chemii",
+              "Prawnikiem",
+              "Pilotem",
+              "Architektem"
+            ],
+            "en": [
+              "Chemistry teacher",
+              "Lawyer",
+              "Pilot",
+              "Architect"
+            ],
+            "de": [
+              "Chemielehrer",
+              "Anwalt",
+              "Pilot",
+              "Architekt"
+            ],
+            "fr": [
+              "Professeur de chimie",
+              "Avocat",
+              "Pilote",
+              "Architecte"
+            ],
+            "es": [
+              "Profesor de química",
+              "Abogado",
+              "Piloto",
+              "Arquitecto"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "ser_game_of_thrones_2011",
+    "type": "series",
+    "studios": [
+      "warner"
+    ],
+    "genres": [
+      "fantasy",
+      "drama",
+      "adventure"
+    ],
+    "franchises": [
+      "game_of_thrones"
+    ],
+    "year": 2011,
+    "difficulty": 1,
+    "i18n": {
+      "ru": {
+        "title": "Игра престолов",
+        "aliases": [
+          "ИП"
+        ],
+        "hints": [
+          "Вестерос и Железный трон",
+          "Дома Старков, Ланнистеров и Таргариенов"
+        ]
+      },
+      "uk": {
+        "title": "Гра престолів",
+        "aliases": [],
+        "hints": [
+          "Вестерос і Залізний трон"
+        ]
+      },
+      "pl": {
+        "title": "Gra o tron",
+        "aliases": [],
+        "hints": [
+          "Westeros i Żelazny Tron"
+        ]
+      },
+      "en": {
+        "title": "Game of Thrones",
+        "aliases": [
+          "GoT"
+        ],
+        "hints": [
+          "Westeros and the Iron Throne",
+          "Dragons and Great Houses"
+        ]
+      },
+      "de": {
+        "title": "Game of Thrones",
+        "aliases": [],
+        "hints": [
+          "Westeros und der Eiserne Thron"
+        ]
+      },
+      "fr": {
+        "title": "Game of Thrones",
+        "aliases": [],
+        "hints": [
+          "Westeros et le Trône de fer"
+        ]
+      },
+      "es": {
+        "title": "Juego de tronos",
+        "aliases": [],
+        "hints": [
+          "Poniente y el Trono de Hierro"
+        ]
+      }
+    },
+    "clues": {
+      "campaignQuestions": [
+        {
+          "q": {
+            "ru": "Как называется континент, на котором разворачивается большая часть событий «Игры престолов»?",
+            "uk": "Як називається континент, на якому відбувається більшість подій «Гри престолів»?",
+            "pl": "Jak nazywa się kontynent, na którym rozgrywa się większość wydarzeń „Gry o tron”?",
+            "en": "What is the continent where most of Game of Thrones takes place called?",
+            "de": "Wie heißt der Kontinent, auf dem der Großteil von Game of Thrones spielt?",
+            "fr": "Comment s'appelle le continent où se déroule la majeure partie de Game of Thrones ?",
+            "es": "¿Cómo se llama el continente donde ocurre la mayor parte de Juego de tronos?"
+          },
+          "options": {
+            "ru": [
+              "Вестерос",
+              "Гондор",
+              "Тамриэль",
+              "Азерот"
+            ],
+            "uk": [
+              "Вестерос",
+              "Ґондор",
+              "Тамріель",
+              "Азерот"
+            ],
+            "pl": [
+              "Westeros",
+              "Gondor",
+              "Tamriel",
+              "Azeroth"
+            ],
+            "en": [
+              "Westeros",
+              "Gondor",
+              "Tamriel",
+              "Azeroth"
+            ],
+            "de": [
+              "Westeros",
+              "Gondor",
+              "Tamriel",
+              "Azeroth"
+            ],
+            "fr": [
+              "Westeros",
+              "Gondor",
+              "Tamriel",
+              "Azeroth"
+            ],
+            "es": [
+              "Poniente",
+              "Gondor",
+              "Tamriel",
+              "Azeroth"
+            ]
+          },
+          "correctIndex": 0
+        },
+        {
+          "q": {
+            "ru": "Какой девиз связан с домом Старков в «Игре престолов»?",
+            "uk": "Який девіз пов'язаний з домом Старків у «Грі престолів»?",
+            "pl": "Jakie hasło wiąże się z rodem Starków w „Grze o tron”?",
+            "en": "What motto is associated with House Stark in Game of Thrones?",
+            "de": "Welches Motto gehört zu Haus Stark in Game of Thrones?",
+            "fr": "Quelle devise est associée à la maison Stark dans Game of Thrones ?",
+            "es": "¿Qué lema se asocia con la Casa Stark en Juego de tronos?"
+          },
+          "options": {
+            "ru": [
+              "Зима близко",
+              "Услышь мой рёв",
+              "Огонь и кровь",
+              "Наше время придёт"
+            ],
+            "uk": [
+              "Зима близько",
+              "Почуй мій рев",
+              "Вогонь і кров",
+              "Наш час настане"
+            ],
+            "pl": [
+              "Nadchodzi zima",
+              "Usłysz mój ryk",
+              "Ogień i krew",
+              "Nasz czas nadejdzie"
+            ],
+            "en": [
+              "Winter Is Coming",
+              "Hear Me Roar",
+              "Fire and Blood",
+              "Our Time Will Come"
+            ],
+            "de": [
+              "Der Winter naht",
+              "Hört mich brüllen",
+              "Feuer und Blut",
+              "Unsere Zeit kommt"
+            ],
+            "fr": [
+              "L'hiver vient",
+              "Entends-moi rugir",
+              "Feu et sang",
+              "Notre heure viendra"
+            ],
+            "es": [
+              "Se acerca el invierno",
+              "Oye mi rugido",
+              "Fuego y sangre",
+              "Llegará nuestro momento"
+            ]
+          },
+          "correctIndex": 0
+        }
+      ]
+    }
+  }
+]
