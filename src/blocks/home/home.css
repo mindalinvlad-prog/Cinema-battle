@@ -1,7 +1,8 @@
 .cb-home-stage {
   position: relative;
   overflow: hidden;
-  min-height: 100%;
+  min-height: 100dvh;
+  width: 100%;
 }
 
 .cb-online-peek-layer {
@@ -54,7 +55,9 @@
   position: relative;
   z-index: 2;
   will-change: transform;
-  padding: 12px 16px 84px;
+  min-height: 100dvh;
+  width: 100%;
+  padding: 12px 16px calc(84px + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -341,20 +344,13 @@
   color: #93b5a6;
 }
 
-.cb-footer-powered {
-  margin-top: 4px;
-  text-align: center;
-  font-size: 12px;
-  color: rgba(152, 181, 169, 0.6);
-}
-
 .cb-mode-carousel {
   position: fixed;
   left: 50%;
-  bottom: 14px;
+  bottom: calc(14px + env(safe-area-inset-bottom));
   transform: translateX(-50%);
   z-index: 20;
-  width: min(396px, calc(100% - 28px));
+  width: min(520px, calc(100% - 28px));
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px;

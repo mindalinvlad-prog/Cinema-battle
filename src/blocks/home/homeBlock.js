@@ -374,8 +374,6 @@ export function renderHomeBlock({
             </button>
           </div>
         </div>
-
-        <div class="cb-footer-powered">Powered by Netlify</div>
       </div>
 
       <div class="cb-mode-carousel" id="cb-home-carousel">
