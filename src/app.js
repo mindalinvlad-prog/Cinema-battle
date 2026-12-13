@@ -20,7 +20,7 @@ const FALLBACK_DICTS = {
       continueSub: "Погружайся в культовые франшизы и сериалы",
       dailyTitle: "Ежедневное задание",
       dailyCardTitle: "Угадай фильм по эмодзи",
-      dailySub: "3 ребуса в день",
+      dailySub: "Увлекательные ребусы о кино каждый день",
       allStories: "Все истории ›",
       playBtn: "Играть →",
       modesTitle: "Режимы игры",
